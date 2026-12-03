@@ -1,0 +1,25 @@
+# alexander-marquardt/facet-vocabulary describes itself to agent-ops (agent-ops#3044): it describes, it prescribes nothing.
+# The schema: agent-ops v3/docs/each-product-repo-describes-itself-in-agent-ops-yaml.md
+version: 1
+repo: alexander-marquardt/facet-vocabulary
+lanes:
+  lane:developer-efficiency: 20
+  lane:integrator: 25
+  lane:core-prism: 40
+  lane:sister-repos: 15
+  lane:runtime-performance: 25
+  lane:ci-throughput: 15
+  lane:code-cleanliness: 15
+  lane:benchmarks-articles: 25
+  lane:security: 30
+  lane:search-quality: 0
+  lane:merchandiser-experience: 3
+  lane:reliability: 15
+required_checks: .github/required-checks.json
+runner: github-hosted
+merge_method: optimistic-gate
+pr_ceiling: 3   # a starting value: no flow measured yet (python3 -m v3.flowmeasure once the repo has merged PRs)
+stable_branch: main
+deploys: []   # nothing: a standalone Python repo
+depends_on: []
+boot_check: null
