@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from spike import ri_check, rules, run
+from spike import ri_check, rules, run, wands_run
 from spike.rules import TaxonomyIndex, components, rows_for
 from spike.snapshots import SNAPSHOTS, ChecksumMismatch, verify
 from spike.taxonomy import Taxonomy
@@ -220,3 +220,88 @@ def test_report_carries_the_r_and_i_numbers(wn, tax, tmp_path):
     assert "## Sanity check against R&I's reviewed rows (slice 2)" in text
     assert "| Recalled (R&I row 1 / extra rows / all) | 1 / 2 / 3 of 4 (75%) |" in text
     assert "| Proposed beyond the name | 13, on 2 names; R&I holds 3 of them |" in text
+
+
+# Slice 3: the recommendation, on invented pages in the shape of elastic/prism-wands' two pages.
+WANDS_RESULTS = FIXTURES / "wands_results.md"
+WANDS_BENCHMARK = FIXTURES / "wands_benchmark.md"
+
+
+def wands_fixture() -> dict:
+    return wands_run.build(
+        WANDS_RESULTS.read_text(encoding="utf-8"), WANDS_BENCHMARK.read_text(encoding="utf-8"), "fixture@0"
+    )
+
+
+def test_wands_reader_keeps_the_four_systems_in_two_groups_and_the_comparison_section_only():
+    data = wands_fixture()
+    res = data["results"]
+    assert res["queries"] == "4 of 8, split in two halves with seed 7"
+    assert sorted(res["ndcg10"]) == ["all groups", "category"]
+    assert sorted(res["ndcg10"]["all groups"]) == sorted(wands_run.SYSTEMS)
+    assert res["ndcg10"]["category"]["prism-ri-policies"] == {"scored": 2, "ndcg10": 0.65, "change": 0.05, "p": 0.3}
+    assert res["ndcg10"]["all groups"]["prism-out-of-the-box"]["change"] is None
+    assert res["run_sha256"] == {s: c * 64 for s, c in zip(
+        ("prism-out-of-the-box", "prism-ri-policies", "prism-llm-vocabulary", "elasticsearch-elser"), "abcd")}
+    assert data["llm_vocabulary_against_ri_policies"] == {
+        "all groups": {"queries": 4, "llm_higher": 1, "ri_higher": 2, "same": 1, "mean_change": -0.01},
+        "category": {"queries": 2, "llm_higher": 0, "ri_higher": 2, "same": 0, "mean_change": -0.05},
+    }
+
+
+def test_wands_reader_refuses_a_page_missing_a_cited_figure():
+    text = WANDS_RESULTS.read_text(encoding="utf-8")
+    cut = "\n".join(line for line in text.splitlines() if not line.startswith("| category   | prism-ri-policies"))
+    with pytest.raises(wands_run.PageError, match="category / prism-ri-policies"):
+        wands_run.read_results(cut)
+    with pytest.raises(wands_run.PageError, match="heading"):
+        wands_run.read_comparison("# no such section\n")
+
+
+def test_wands_figures_file_is_byte_identical(tmp_path):
+    out = []
+    for i in range(2):
+        path = tmp_path / f"wands_run_{i}.json"
+        wands_run.write(wands_fixture(), path)
+        out.append(path.read_bytes())
+    assert out[0] == out[1]
+
+
+def test_by_rule_counts_each_rule_alone():
+    rows = [
+        {"value": "A", "phrase": "x", "row_type": "equivalent", "rules": ["variant:singular"], "sources": ["name"]},
+        {"value": "B", "phrase": "x", "row_type": "narrower", "rules": ["wordnet:hyponym"], "sources": ["wordnet"]},
+        {"value": "C", "phrase": "x", "row_type": "narrower", "rules": ["wordnet:hyponym"], "sources": ["wordnet"]},
+        {"value": "C", "phrase": "y", "row_type": "narrower",
+         "rules": ["split:component", "wordnet:hyponym"], "sources": ["name", "wordnet"]},
+    ]
+    assert run.by_rule(rows) == {
+        "split:component": {"rows": 1, "values": 1, "phrases": 1, "multi": 0},
+        "variant:singular": {"rows": 1, "values": 1, "phrases": 1, "multi": 0},
+        "wordnet:hyponym": {"rows": 3, "values": 2, "phrases": 2, "multi": 1},
+    }
+
+
+def test_report_carries_the_recommendation_with_109s_figures(wn, tax, tmp_path):
+    header, docs = ri_check.read_record(RI_RECORD)
+    path = tmp_path / "ri_check.json"
+    ri_check.write(ri_check.compare(docs, wn, tax), header, "fixture", {"wordnet": "fixture"}, path)
+    rows = run.parse(run.generate(["Sofas"], wn, tax, {"wordnet": "fixture"}))
+    text = run.report(
+        rows, ["Sofas"], rows, ["Sofas"], {"wordnet": "fixture"},
+        ri=json.loads(path.read_text()), wands=wands_fixture(),
+    )
+    assert "## Recommendation (slice 3)" in text
+    assert "### Recommendation: build only part" in text
+    assert "| category | prism-ri-policies | 2 | 0.6500 | +0.0500 | 0.3000 |" in text
+    assert "| category | 2 | 0 | 2 | 0 | -0.0500 |" in text
+    assert "`prism-ri-policies` `bbbbbbbbbbbb`" in text
+    assert "moves nDCG@10 by +0.0200 over out of the box (p 0.4000), +0.0500 on the category" in text
+    assert "it lowers 2 of them and raises 0" in text
+    assert "propose 3 of its 4 reviewed rows beyond the name (75.0%)" in text
+    assert text.index("## Sanity check against R&I") < text.index("## Recommendation (slice 3)")
+
+
+def test_report_has_no_recommendation_without_the_figures(wn, tax):
+    rows = run.parse(run.generate(["Sofas"], wn, tax, {"wordnet": "fixture"}))
+    assert "## Recommendation" not in run.report(rows, ["Sofas"], rows, ["Sofas"], {"wordnet": "fixture"})
