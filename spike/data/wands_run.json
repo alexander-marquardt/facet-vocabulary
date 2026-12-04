@@ -1,0 +1,89 @@
+{
+  "about": "elastic/prism-wands#109's measured run, as that repo publishes it (issue #1 slice 3): per-group figures only, no WANDS query or judgment.",
+  "llm_vocabulary_against_ri_policies": {
+    "all groups": {
+      "llm_higher": 42,
+      "mean_change": -0.0071,
+      "queries": 240,
+      "ri_higher": 61,
+      "same": 137
+    },
+    "category": {
+      "llm_higher": 22,
+      "mean_change": -0.0141,
+      "queries": 112,
+      "ri_higher": 41,
+      "same": 49
+    }
+  },
+  "results": {
+    "ndcg10": {
+      "all groups": {
+        "elasticsearch-elser": {
+          "change": 0.114,
+          "ndcg10": 0.7345,
+          "p": 0.0001,
+          "scored": 240
+        },
+        "prism-llm-vocabulary": {
+          "change": 0.0011,
+          "ndcg10": 0.6216,
+          "p": 0.92,
+          "scored": 240
+        },
+        "prism-out-of-the-box": {
+          "change": null,
+          "ndcg10": 0.6205,
+          "p": null,
+          "scored": 240
+        },
+        "prism-ri-policies": {
+          "change": 0.0082,
+          "ndcg10": 0.6287,
+          "p": 0.3615,
+          "scored": 240
+        }
+      },
+      "category": {
+        "elasticsearch-elser": {
+          "change": 0.1299,
+          "ndcg10": 0.7546,
+          "p": 0.0001,
+          "scored": 112
+        },
+        "prism-llm-vocabulary": {
+          "change": 0.0088,
+          "ndcg10": 0.6335,
+          "p": 0.634,
+          "scored": 112
+        },
+        "prism-out-of-the-box": {
+          "change": null,
+          "ndcg10": 0.6247,
+          "p": null,
+          "scored": 112
+        },
+        "prism-ri-policies": {
+          "change": 0.0229,
+          "ndcg10": 0.6476,
+          "p": 0.1875,
+          "scored": 112
+        }
+      }
+    },
+    "queries": "240 of 480, split in two halves with seed 15817",
+    "run_sha256": {
+      "elasticsearch-elser": "08c2d10e15016620ffcd16650199e1ac1a7c8ec4083ae9fb1a5d2e8fd38db78d",
+      "prism-llm-vocabulary": "3b4ce0de9e9360731708b6ac8fcf6448e2e54237053d814f8223569548fc278d",
+      "prism-out-of-the-box": "dd3105d24a8e883b95b669abe69265646e273e496e7959f92b802161c5cf6bbb",
+      "prism-ri-policies": "c26b315ac3302b6168c3e61a7a8512b67448d345ba9a99b0600327bdfca2bff8"
+    },
+    "trec_eval_sha256": {
+      "elasticsearch-elser": "5857181ec3f39a0b3cd905e1d4a91755c37115c81fc38c4257ab559981df5485",
+      "prism-llm-vocabulary": "81b6b2ff71b9235c055aa5189e53a195f3349926e96cd5a8bd3496c088b865a9",
+      "prism-out-of-the-box": "b5c936f7b12a6b1e44d4c4d00ae6e80254d1e8a5e251bc9f921afd2309b856ee",
+      "prism-ri-policies": "7b9448e19088916aff283f9e0de9da559e667d216c00c7a7a93be807845d8104"
+    }
+  },
+  "source": "elastic/prism-wands@cd50873d"
+}

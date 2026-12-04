@@ -1,6 +1,6 @@
 # Spike: are WordNet and the Google product taxonomy rich enough? (issue #1)
 
-A throwaway script, not the tool: it measures whether two public lexical sources produce useful facet vocabulary from the WANDS product class and category names alone. The numbers and 50 sampled classes are in [REPORT.md](REPORT.md). Slice 1 is the generator and its numbers; slice 2, the check against elastic/prism-retail-and-industrial's reviewed rows, is [below](#slice-2-the-ri-sanity-check); the recommendation (slice 3, after elastic/prism-wands#109 is measured) comes next.
+A throwaway script, not the tool: it measures whether two public lexical sources produce useful facet vocabulary from the WANDS product class and category names alone. The numbers and 50 sampled classes are in [REPORT.md](REPORT.md). Slice 1 is the generator and its numbers; slice 2, the check against elastic/prism-retail-and-industrial's reviewed rows, is [below](#slice-2-the-ri-sanity-check); the recommendation (slice 3), read against elastic/prism-wands#109's measured run, is [below](#slice-3-the-recommendation) and at the end of REPORT.md's numbers.
 
 ## Run it
 
@@ -8,7 +8,7 @@ A throwaway script, not the tool: it measures whether two public lexical sources
 python3 -m spike all .snapshots
 ```
 
-It needs Python 3.11 or later and nothing outside the standard library. It downloads each snapshot into `.snapshots/` once and refuses any file whose SHA-256 is not the pinned one ([snapshots.py](snapshots.py)), then writes `spike/data/` (the name lists), `spike/out/` (every row, JSONL, not committed) and `REPORT.md`, which also carries slice 2's counts from `spike/data/ri_check.json`. Nothing is fetched while rows are generated. Two runs give byte-identical files; `tests/test_spike.py` checks that and each rule below on small fixture fragments.
+It needs Python 3.11 or later and nothing outside the standard library. It downloads each snapshot into `.snapshots/` once and refuses any file whose SHA-256 is not the pinned one ([snapshots.py](snapshots.py)), then writes `spike/data/` (the name lists), `spike/out/` (every row, JSONL, not committed) and `REPORT.md`, which also carries slice 2's counts from `spike/data/ri_check.json` and slice 3's recommendation from `spike/data/wands_run.json`. Nothing is fetched while rows are generated. Two runs give byte-identical files; `tests/test_spike.py` checks that and each rule below on small fixture fragments.
 
 ## Inputs
 
@@ -87,3 +87,28 @@ The numbers are in REPORT.md (R&I record of 2026-12-03).
 - **The issue's three true synonyms show why.** WordNet's most frequent artifact sense of `trainer` is a flight simulator (`flight simulator`, `link trainer`), not a shoe, so `sneaker` is not proposed. `Duvets` gives `continental quilt` and `eiderdown` but not `comforter`. WordNet files `comforter` under `quilt`, the broader term above `duvet`, and the rules walk down to hyponyms, never up. (Its most frequent sense of `comforter` is also a baby's pacifier.) `Hex keys` gives nothing beyond its name, because WordNet has no `hex key` and no `allen key`. Retail synonyms are regional and trade words, and WordNet's general-English senses miss them.
 - **Row type agrees on 2 of the 10 recalled rows.** On 7, R&I keeps the word on an extra row (it triggers the category but is not a spelling of it) and the rules make it equivalent. WordNet's "same synset" is looser than a merchandiser's "same thing".
 - **Few proposals hit an exclusion.** 2 proposals equal an exclusion on their own name (R&I excludes 7 rows on these names), and 16 hit a word R&I excludes everywhere. With so few exclusions recorded, this measures little.
+
+## Slice 3: the recommendation
+
+```
+gh api repos/elastic/prism-wands/contents/docs/wands-benchmark-results.md -H "Accept: application/vnd.github.raw" > results.md
+gh api repos/elastic/prism-wands/contents/docs/wands-benchmark.md -H "Accept: application/vnd.github.raw" > benchmark.md
+python3 -m spike wands results.md benchmark.md "elastic/prism-wands@<commit>"
+python3 -m spike all .snapshots
+```
+
+The recommendation (build, build only part, or stop) is read against elastic/prism-wands#109's run: the R&I-ported policies (`prism-ri-policies`) on WANDS, and the same policies with a vocabulary an LLM wrote from the catalogue names alone (`prism-llm-vocabulary`, elastic/prism-wands#115). The first command keeps only the figures it cites in `spike/data/wands_run.json`, with the commit they came from ([wands_run.py](wands_run.py)); the second puts them, and the recommendation, into REPORT.md. The recommendation's numbers are all computed from the committed files; its verdict is a judgement, written on 2026-12-04 from the numbers then.
+
+- **W1 Figures read.** From `docs/wands-benchmark-results.md`: the `Queries:` line, each run file's sha256, and the nDCG@10, change against out of the box and p of `prism-out-of-the-box`, `prism-ri-policies`, `prism-llm-vocabulary` and `elasticsearch-elser`, on all groups and on the category group. From `docs/wands-benchmark.md`: the query-by-query table under "The LLM vocabulary against the R&I-ported policies". A page that lacks one of them is refused. No WANDS query or judgment is read.
+- **W2 Rows by rule.** Every row of slice 1 counts under each rule it carries. *Bound to more than one value* is counted on that rule's rows alone. The *name* rules are N1 components (`split:component`) and V1 to V3 (`variant:*`): they read the name and nothing else. The share of misfiring phrases given for name rules against source rules sums phrases over the rules, so a phrase two rules give counts twice.
+- **W3 What decides it.** Build all of it only if the vocabulary on top of the ported set raised nDCG@10 on #109's run and the sources found most of R&I's reviewed rows; stop if no part of the rows is both cheap and rarely misfiring; otherwise build that part only.
+
+No rule was changed after reading the numbers (2026-12-04).
+
+## What slice 3 shows
+
+The recommendation is **build only part**: the rows from the name itself, imported into elastic/prism-wands#107's blind row; WordNet and the Google taxonomy stay out. The numbers are in REPORT.md.
+
+- **#109 shows a vocabulary is not where the WANDS gap is.** The R&I-ported set is +0.0082 nDCG@10 over out of the box on the 240 held-out queries (p 0.36), and the LLM's catalogue-only vocabulary on top of it is -0.0071, -0.0141 on the 112 category queries (41 lower, 22 higher). ELSER is +0.1140.
+- **The sources miss a merchandiser's synonyms** (slice 2: 10 of 261 reviewed rows) **and misfire**: 10.8% of WordNet and taxonomy phrases bind more than one product class, against 2.5% of name phrases.
+- **The name rows are what a starter tool can supply safely**: singular, spelling and compound variants and the components of a listed name, with no source licence to settle. Whether they move WANDS at all is #107's blind row to measure; if they do not, the answer is stop.
