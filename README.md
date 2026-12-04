@@ -9,4 +9,14 @@ Give it a list of category names (or other facet values, such as colours). It re
 
 It reads only the names it is given and pinned snapshots of public sources. It never reads products, queries or relevance judgments, and the same input always gives the same output.
 
-Status: being designed. A spike (issue #1) measures first whether public sources are rich enough: [spike/README.md](spike/README.md), with its numbers in [spike/REPORT.md](spike/REPORT.md). Its recommendation, read against elastic/prism-wands#109's measured run: build only the rows made from the name itself (singular, spelling and compound variants, and the components of a name that lists several things), and leave WordNet and the Google taxonomy out.
+Status: the name rules write rows (below); the rest is being designed. A spike (issue #1) measures first whether public sources are rich enough: [spike/README.md](spike/README.md), with its numbers in [spike/REPORT.md](spike/REPORT.md). Its recommendation, read against elastic/prism-wands#109's measured run: build only the rows made from the name itself (singular, spelling and compound variants, and the components of a name that lists several things), and leave WordNet and the Google taxonomy out.
+
+## The WANDS product class rows
+
+`python3 -m facet_vocabulary wands-rows` writes [rows/wands/PRODUCT_CLASS_name_rows.yaml](rows/wands/PRODUCT_CLASS_name_rows.yaml) from the WANDS product class names in [spike/data/wands_classes.txt](spike/data/wands_classes.txt). Only the name rules run, the part the spike recommends building ([spike/README.md](spike/README.md), "What slice 3 shows"): N1 components, V1 singular, V2 spelling and V3 compounds. WordNet is read only to make a word singular and to attest a spelling or a compound, from the subset committed in `facet_vocabulary/data/wordnet`, so the command needs no download and the same names give the same bytes. `python3 -m facet_vocabulary wordnet-subset <dir>` rebuilds that subset from the pinned WordNet 3.0 snapshot (`python3 -m spike fetch <dir>`) and refuses one that gives other rows than the full files.
+
+The file is in the format `prism-engine import-value-row-entries` reads, as elastic/prism-wands' `data/wands/vocab_rows/*_blind_phrases.yaml` are: each entry is `added` to the class it came from (`path`), an equivalent with no `row` (the word joins the class's own row) and a narrower one, each component of a class that names several things, on `row: 2`; its `curation_note` names the rules (N1, V1, V2, V3) and the class.
+
+elastic/prism-wands#107 imports it by copying the file into its `data/wands/vocab_rows/` and running, once PRODUCT_CLASS is populated:
+
+    prism-engine import-value-row-entries --marker PRODUCT_CLASS --file data/wands/vocab_rows/PRODUCT_CLASS_name_rows.yaml

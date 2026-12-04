@@ -118,8 +118,12 @@ class TaxonomyIndex:
         return cls(taxonomy, index)
 
 
-def rows_for(value: str, wn: WordNet, tax: TaxonomyIndex, caps: bool = True) -> list[dict]:
-    """Every row the rules give for `value`, one per phrase, sorted by phrase."""
+def rows_for(
+    value: str, wn: WordNet, tax: TaxonomyIndex | None, caps: bool = True, name_only: bool = False
+) -> list[dict]:
+    """Every row the rules give for `value`, one per phrase, sorted by phrase. With `name_only`,
+    only the name rules run (N1 components, V1 to V3 variants: no WordNet synonym or hyponym and
+    no taxonomy row), and `tax` is not read."""
     found: dict[str, dict] = {}
     comps = components(value, wn)
     own = " ".join(tokens(value))
@@ -149,14 +153,16 @@ def rows_for(value: str, wn: WordNet, tax: TaxonomyIndex, caps: bool = True) -> 
         head = find_head(comp, wn)
         if head is not None:
             modifier, lemma = head
-            sense = wn.artifact_senses(lemma)[0]  # A1: the most frequent artifact sense only
             prefix = " ".join(modifier)
+            if lemma.replace("_", " ") != " ".join(comp[len(modifier) :]):
+                add(f"{prefix} {lemma}", alt_type, "wordnet", "variant:compound")
+            if name_only:
+                continue
+            sense = wn.artifact_senses(lemma)[0]  # A1: the most frequent artifact sense only
             for other in sense.lemmas:
                 if other != lemma:
                     rule = "wordnet:synonym+modifier" if modifier else "wordnet:synonym"
                     add(f"{prefix} {other}", alt_type, "wordnet", rule)
-            if lemma.replace("_", " ") != " ".join(comp[len(modifier) :]):
-                add(f"{prefix} {lemma}", alt_type, "wordnet", "variant:compound")
             if not modifier:
                 # R2: hyponyms are narrower; a compound's head's hyponyms are not used.
                 closure = wn.hyponym_closure(sense)
@@ -165,6 +171,8 @@ def rows_for(value: str, wn: WordNet, tax: TaxonomyIndex, caps: bool = True) -> 
                 for child in closure:
                     for child_lemma in child.lemmas:
                         add(child_lemma, NARROWER, "wordnet", "wordnet:hyponym")
+        if name_only:
+            continue
         # G1: the descendants of a taxonomy node named like this component are narrower.
         paths = tax.by_component.get(phrase, [])
         if caps and len(paths) > 1:

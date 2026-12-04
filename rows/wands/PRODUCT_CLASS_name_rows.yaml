@@ -1,0 +1,3615 @@
+# The PRODUCT_CLASS vocabulary's name-derived rows (alexander-marquardt/facet-vocabulary#10).
+# GENERATED: do not edit by hand; run
+#   python3 -m facet_vocabulary wands-rows
+# which builds it from the WANDS product class names in spike/data/wands_classes.txt
+# (the `product_class` column of wayfair/WANDS@3b74dcf4ba29ab8ff3e6a50b5b09fc627cb882b5 product.csv)
+# and Princeton WordNet 3.0 (database files), read from the subset in facet_vocabulary/data/wordnet,
+# and nothing else: no product text, query or relevance label is read. Only the name rules run
+# (spike/README.md): N1 components, V1 singular, V2 spelling, V3 compounds. An equivalent row
+# has no `row` and joins the class's own row; a narrower one (each component of a class that
+# names several things) is on row 2. Each `curation_note` names its rules and the class.
+# Loaded by
+#   prism-engine import-value-row-entries --marker PRODUCT_CLASS --file <this file>
+entries:
+  - term: "accent chair"
+    path: "Accent Chairs"
+    state: added
+    curation_note: 'V1 singular of "Accent Chairs"'
+  - term: "accent chest"
+    path: "Accent Chests / Cabinets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Accent Chests / Cabinets"'
+  - term: "accent mirror"
+    path: "Wall & Accent Mirrors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Wall & Accent Mirrors"'
+  - term: "accent pillow"
+    path: "Accent Pillows"
+    state: added
+    curation_note: 'V1 singular of "Accent Pillows"'
+  - term: "accent stool"
+    path: "Accent Stools"
+    state: added
+    curation_note: 'V1 singular of "Accent Stools"'
+  - term: "accent tile"
+    path: "Accent Tiles"
+    state: added
+    curation_note: 'V1 singular of "Accent Tiles"'
+  - term: "accessory"
+    path: "Bar Equipment & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bar Equipment & Accessories"'
+  - term: "accessory"
+    path: "Ceiling Fan Parts and Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ceiling Fan Parts and Accessories"'
+  - term: "accessory"
+    path: "Commercial Plumbing Parts & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Commercial Plumbing Parts & Accessories"'
+  - term: "accessory"
+    path: "Curtain Hardware & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Curtain Hardware & Accessories"'
+  - term: "accessory"
+    path: "Dog and Cat Bowls, Feeders & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dog and Cat Bowls, Feeders & Accessories"'
+  - term: "accessory"
+    path: "Fencing & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Fencing & Accessories"'
+  - term: "accessory"
+    path: "Grilling Tools & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Grilling Tools & Accessories"'
+  - term: "accessory"
+    path: "Hammock Stands and Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Hammock Stands and Accessories"'
+  - term: "accessory"
+    path: "Institutional Furniture Parts & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Institutional Furniture Parts & Accessories"'
+  - term: "accessory"
+    path: "Pasta Makers & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pasta Makers & Accessories"'
+  - term: "accessory"
+    path: "Shower Curtain Hooks and Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower Curtain Hooks and Accessories"'
+  - term: "accessory"
+    path: "Table Top Games & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Table Top Games & Accessories"'
+  - term: "activity table"
+    path: "Activity Tables"
+    state: added
+    curation_note: 'V1 singular of "Activity Tables"'
+  - term: "address plaque"
+    path: "Address Plaques & Lettering"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Address Plaques & Lettering"'
+  - term: "adirondack chair"
+    path: "Adirondack Chairs"
+    state: added
+    curation_note: 'V1 singular of "Adirondack Chairs"'
+  - term: "adjustable bed"
+    path: "Adjustable Beds"
+    state: added
+    curation_note: 'V1 singular of "Adjustable Beds"'
+  - term: "air conditioner"
+    path: "Air Conditioners"
+    state: added
+    curation_note: 'V1 singular of "Air Conditioners"'
+  - term: "air fryer"
+    path: "Air Fryers"
+    state: added
+    curation_note: 'V1 singular of "Air Fryers"'
+  - term: "air mattress"
+    path: "Air Mattresses"
+    state: added
+    curation_note: 'V1 singular of "Air Mattresses"'
+  - term: "air purifier"
+    path: "Air Purifiers"
+    state: added
+    curation_note: 'V1 singular of "Air Purifiers"'
+  - term: "air treatment accessory"
+    path: "Air Treatment Accessories"
+    state: added
+    curation_note: 'V1 singular of "Air Treatment Accessories"'
+  - term: "alternative fuel fireplace"
+    path: "Electric & Alternative Fuel Fireplaces"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Electric & Alternative Fuel Fireplaces"'
+  - term: "aquarium"
+    path: "Aquariums & Bowls"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Aquariums & Bowls"'
+  - term: "arbor"
+    path: "Arbors"
+    state: added
+    curation_note: 'V1 singular of "Arbors"'
+  - term: "arbour"
+    path: "Arbors"
+    state: added
+    curation_note: 'V2 spelling of "Arbors"'
+  - term: "area rug"
+    path: "Area Rugs"
+    state: added
+    curation_note: 'V1 singular of "Area Rugs"'
+  - term: "armoire"
+    path: "Armoires & Wardrobes"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Armoires & Wardrobes"'
+  - term: "art room supply"
+    path: "Art Room Supplies"
+    state: added
+    curation_note: 'V1 singular of "Art Room Supplies"'
+  - term: "atlas"
+    path: "Maps & Atlases"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Maps & Atlases"'
+  - term: "audio tower"
+    path: "Audio Towers"
+    state: added
+    curation_note: 'V1 singular of "Audio Towers"'
+  - term: "awning"
+    path: "Awnings"
+    state: added
+    curation_note: 'V1 singular of "Awnings"'
+  - term: "baby blanket"
+    path: "Baby Blankets"
+    state: added
+    curation_note: 'V1 singular of "Baby Blankets"'
+  - term: "baby playmats"
+    path: "Nap Mats & Baby Playmats"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Nap Mats & Baby Playmats"'
+  - term: "backgammon"
+    path: "Chess, Checkers, and Backgammon"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Chess, Checkers, and Backgammon"'
+  - term: "bakeware set"
+    path: "Bakeware Sets"
+    state: added
+    curation_note: 'V1 singular of "Bakeware Sets"'
+  - term: "baking dish"
+    path: "Baking Dishes"
+    state: added
+    curation_note: 'V1 singular of "Baking Dishes"'
+  - term: "baking sheet"
+    path: "Baking Sheets"
+    state: added
+    curation_note: 'V1 singular of "Baking Sheets"'
+  - term: "bar"
+    path: "Bars & Bar Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bars & Bar Sets"'
+  - term: "bar cart"
+    path: "Bar Carts"
+    state: added
+    curation_note: 'V1 singular of "Bar Carts"'
+  - term: "bar center"
+    path: "Outdoor Sinks & Bar Centers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Outdoor Sinks & Bar Centers"'
+  - term: "bar centre"
+    path: "Outdoor Sinks & Bar Centers"
+    state: added
+    row: 2
+    curation_note: 'V2 spelling of "Outdoor Sinks & Bar Centers"'
+  - term: "bar equipment"
+    path: "Bar Equipment & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bar Equipment & Accessories"'
+  - term: "bar set"
+    path: "Bars & Bar Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bars & Bar Sets"'
+  - term: "bar stool"
+    path: "Bar Stools"
+    state: added
+    curation_note: 'V1 singular of "Bar Stools"'
+  - term: "bar table"
+    path: "Pub/Bar Tables & Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pub/Bar Tables & Sets"'
+  - term: "bar tool"
+    path: "Bar & Wine Tools"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bar & Wine Tools"'
+  - term: "barndoor hardware"
+    path: "Barn Door Hardware"
+    state: added
+    curation_note: 'V3 compound of "Barn Door Hardware"'
+  - term: "barware"
+    path: "Glassware & Barware"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Glassware & Barware"'
+  - term: "base"
+    path: "Patio Umbrella Stands & Bases"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Patio Umbrella Stands & Bases"'
+  - term: "basket"
+    path: "Boxes, Bins, Baskets, & Buckets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Boxes, Bins, Baskets, & Buckets"'
+  - term: "basket"
+    path: "Hampers & Baskets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Hampers & Baskets"'
+  - term: "basketball game"
+    path: "Basketball Games"
+    state: added
+    curation_note: 'V1 singular of "Basketball Games"'
+  - term: "bassinet"
+    path: "Bassinets & Cradles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bassinets & Cradles"'
+  - term: "bath accessory"
+    path: "Bath Accessories"
+    state: added
+    curation_note: 'V1 singular of "Bath Accessories"'
+  - term: "bath exhaust fan"
+    path: "Bath Exhaust Fans"
+    state: added
+    curation_note: 'V1 singular of "Bath Exhaust Fans"'
+  - term: "bath rug"
+    path: "Bath Rugs & Mats"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bath Rugs & Mats"'
+  - term: "bath towel"
+    path: "Bath Towels"
+    state: added
+    curation_note: 'V1 singular of "Bath Towels"'
+  - term: "bathroom hardware set"
+    path: "Bathroom Hardware Sets"
+    state: added
+    curation_note: 'V1 singular of "Bathroom Hardware Sets"'
+  - term: "bathroom sink"
+    path: "Bathroom Sinks"
+    state: added
+    curation_note: 'V1 singular of "Bathroom Sinks"'
+  - term: "bathroom sink faucet"
+    path: "Bathroom Sink Faucets"
+    state: added
+    curation_note: 'V1 singular of "Bathroom Sink Faucets"'
+  - term: "bathtub enclosure"
+    path: "Shower and Bathtub Enclosures"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower and Bathtub Enclosures"'
+  - term: "beach chair"
+    path: "Lawn and Beach Chairs"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Lawn and Beach Chairs"'
+  - term: "bean bag"
+    path: "Bean Bags"
+    state: added
+    curation_note: 'V1 singular of "Bean Bags"'
+  - term: "beanbag"
+    path: "Bean Bags"
+    state: added
+    curation_note: 'V3 compound of "Bean Bags"'
+  - term: "beauty organiser"
+    path: "Beauty Organizers"
+    state: added
+    curation_note: 'V2 spelling of "Beauty Organizers"'
+  - term: "beauty organizer"
+    path: "Beauty Organizers"
+    state: added
+    curation_note: 'V1 singular of "Beauty Organizers"'
+  - term: "bed"
+    path: "Beds"
+    state: added
+    curation_note: 'V1 singular of "Beds"'
+  - term: "bed accessory"
+    path: "Bed Accessories"
+    state: added
+    curation_note: 'V1 singular of "Bed Accessories"'
+  - term: "bed frame"
+    path: "Bed Frames"
+    state: added
+    curation_note: 'V1 singular of "Bed Frames"'
+  - term: "bed skirt"
+    path: "Bed Skirts"
+    state: added
+    curation_note: 'V1 singular of "Bed Skirts"'
+  - term: "bedding accessory"
+    path: "Bedding Accessories"
+    state: added
+    curation_note: 'V1 singular of "Bedding Accessories"'
+  - term: "bedding set"
+    path: "Bedding Sets"
+    state: added
+    curation_note: 'V1 singular of "Bedding Sets"'
+  - term: "bedframe"
+    path: "Bed Frames"
+    state: added
+    curation_note: 'V3 compound of "Bed Frames"'
+  - term: "bedroom set"
+    path: "Bedroom Sets"
+    state: added
+    curation_note: 'V1 singular of "Bedroom Sets"'
+  - term: "beekeeping supply"
+    path: "Beekeeping Supplies"
+    state: added
+    curation_note: 'V1 singular of "Beekeeping Supplies"'
+  - term: "bench"
+    path: "Benches"
+    state: added
+    curation_note: 'V1 singular of "Benches"'
+  - term: "beverage refrigerator"
+    path: "Beverage Refrigerators & Coolers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Beverage Refrigerators & Coolers"'
+  - term: "beverage server"
+    path: "Beverage Servers"
+    state: added
+    curation_note: 'V1 singular of "Beverage Servers"'
+  - term: "beverage tub"
+    path: "Ice Buckets, Beverage Tubs & Chillers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ice Buckets, Beverage Tubs & Chillers"'
+  - term: "bidet"
+    path: "Bidets"
+    state: added
+    curation_note: 'V1 singular of "Bidets"'
+  - term: "bidet faucet"
+    path: "Bidet Faucets"
+    state: added
+    curation_note: 'V1 singular of "Bidet Faucets"'
+  - term: "bike rack"
+    path: "Bike And Sport Racks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bike And Sport Racks"'
+  - term: "bin"
+    path: "Boxes, Bins, Baskets, & Buckets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Boxes, Bins, Baskets, & Buckets"'
+  - term: "bird bath"
+    path: "Bird Baths"
+    state: added
+    curation_note: 'V1 singular of "Bird Baths"'
+  - term: "bird cage"
+    path: "Bird Cages"
+    state: added
+    curation_note: 'V1 singular of "Bird Cages"'
+  - term: "bird feeder"
+    path: "Bird Feeders"
+    state: added
+    curation_note: 'V1 singular of "Bird Feeders"'
+  - term: "bird play stand"
+    path: "Bird Play Stand & Playcenters"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bird Play Stand & Playcenters"'
+  - term: "birdbath"
+    path: "Bird Baths"
+    state: added
+    curation_note: 'V3 compound of "Bird Baths"'
+  - term: "birdcage"
+    path: "Bird Cages"
+    state: added
+    curation_note: 'V3 compound of "Bird Cages"'
+  - term: "birdfeeder"
+    path: "Bird Feeders"
+    state: added
+    curation_note: 'V3 compound of "Bird Feeders"'
+  - term: "birdhouse"
+    path: "Birdhouses"
+    state: added
+    curation_note: 'V1 singular of "Birdhouses"'
+  - term: "blanket"
+    path: "Blankets And Throws"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Blankets And Throws"'
+  - term: "blind"
+    path: "Blinds and Shades"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Blinds and Shades"'
+  - term: "board accessory"
+    path: "Board Accessories"
+    state: added
+    curation_note: 'V1 singular of "Board Accessories"'
+  - term: "bookcase"
+    path: "Bookcases"
+    state: added
+    curation_note: 'V1 singular of "Bookcases"'
+  - term: "bookend"
+    path: "Bookends"
+    state: added
+    curation_note: 'V1 singular of "Bookends"'
+  - term: "bottle"
+    path: "Vases, Urns, Jars, & Bottles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Vases, Urns, Jars, & Bottles"'
+  - term: "bounce house"
+    path: "Bounce Houses & Inflatable Slides"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bounce Houses & Inflatable Slides"'
+  - term: "bowl"
+    path: "Aquariums & Bowls"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Aquariums & Bowls"'
+  - term: "bowl"
+    path: "Decorative Plates & Bowls"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Decorative Plates & Bowls"'
+  - term: "box"
+    path: "Boxes, Bins, Baskets, & Buckets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Boxes, Bins, Baskets, & Buckets"'
+  - term: "braisers"
+    path: "Dutch Ovens & Braisers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dutch Ovens & Braisers"'
+  - term: "bread pan"
+    path: "Bread & Loaf Pans"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bread & Loaf Pans"'
+  - term: "breakroom table"
+    path: "Breakroom Tables"
+    state: added
+    curation_note: 'V1 singular of "Breakroom Tables"'
+  - term: "bridge"
+    path: "Landscaping Screens & Bridges"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Landscaping Screens & Bridges"'
+  - term: "broom"
+    path: "Brooms and Sweepers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Brooms and Sweepers"'
+  - term: "bucket"
+    path: "Boxes, Bins, Baskets, & Buckets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Boxes, Bins, Baskets, & Buckets"'
+  - term: "buffet"
+    path: "Sideboards & Buffets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Sideboards & Buffets"'
+  - term: "buffet accessory"
+    path: "Buffet Accessories"
+    state: added
+    curation_note: 'V1 singular of "Buffet Accessories"'
+  - term: "bulletin board"
+    path: "Bulletin Boards, Whiteboards, Chalkboards"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bulletin Boards, Whiteboards, Chalkboards"'
+  - term: "burner"
+    path: "Burners & Hot Plates"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Burners & Hot Plates"'
+  - term: "cabinet"
+    path: "Accent Chests / Cabinets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Accent Chests / Cabinets"'
+  - term: "cabinet"
+    path: "Dartboards And Cabinets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dartboards And Cabinets"'
+  - term: "cabinet accessory"
+    path: "Cabinet and Drawer Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cabinet and Drawer Accessories"'
+  - term: "cabinet backplate"
+    path: "Cabinet and Drawer Backplates"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cabinet and Drawer Backplates"'
+  - term: "cabinet knob"
+    path: "Cabinet and Drawer Knobs"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cabinet and Drawer Knobs"'
+  - term: "cabinet pull"
+    path: "Cabinet and Drawer Pulls"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cabinet and Drawer Pulls"'
+  - term: "caddy"
+    path: "Utensil Crocks, Caddies, Chests and Spoon Rests"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Utensil Crocks, Caddies, Chests and Spoon Rests"'
+  - term: "cake decoration"
+    path: "Cake, Cookie, & Pastry Decoration"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cake, Cookie, & Pastry Decoration"'
+  - term: "cake pan"
+    path: "Cake Pans"
+    state: added
+    curation_note: 'V1 singular of "Cake Pans"'
+  - term: "camping tent"
+    path: "Camping Tents & Shelters"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Camping Tents & Shelters"'
+  - term: "can opener"
+    path: "Can Openers"
+    state: added
+    curation_note: 'V1 singular of "Can Openers"'
+  - term: "candle"
+    path: "Candles"
+    state: added
+    curation_note: 'V1 singular of "Candles"'
+  - term: "candle holder"
+    path: "Candle Holders"
+    state: added
+    curation_note: 'V1 singular of "Candle Holders"'
+  - term: "canister"
+    path: "Canisters & Jars"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Canisters & Jars"'
+  - term: "canopy"
+    path: "Canopies & Gazebos"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Canopies & Gazebos"'
+  - term: "carrier"
+    path: "Crates and Carriers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Crates and Carriers"'
+  - term: "carrier accessory"
+    path: "Pet Crate & Carrier Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pet Crate & Carrier Accessories"'
+  - term: "carry bag"
+    path: "Covers & Carry Bags"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Covers & Carry Bags"'
+  - term: "cart"
+    path: "Carts & Stands"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Carts & Stands"'
+  - term: "cart accessory"
+    path: "Cart Accessories & Parts"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cart Accessories & Parts"'
+  - term: "casino table"
+    path: "Poker & Casino Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Poker & Casino Tables"'
+  - term: "cat bed"
+    path: "Cat Beds"
+    state: added
+    curation_note: 'V1 singular of "Cat Beds"'
+  - term: "cat bowl"
+    path: "Dog and Cat Bowls, Feeders & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dog and Cat Bowls, Feeders & Accessories"'
+  - term: "cat cage"
+    path: "Cat Cages & Playpens"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cat Cages & Playpens"'
+  - term: "cat condo"
+    path: "Cat Condos & Cat Trees"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cat Condos & Cat Trees"'
+  - term: "cat tree"
+    path: "Cat Condos & Cat Trees"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cat Condos & Cat Trees"'
+  - term: "ceiling fan"
+    path: "Ceiling Fans"
+    state: added
+    curation_note: 'V1 singular of "Ceiling Fans"'
+  - term: "ceiling fan light kit"
+    path: "Ceiling Fan Light Kits"
+    state: added
+    curation_note: 'V1 singular of "Ceiling Fan Light Kits"'
+  - term: "ceiling fan part"
+    path: "Ceiling Fan Parts and Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ceiling Fan Parts and Accessories"'
+  - term: "ceiling fanlight kit"
+    path: "Ceiling Fan Light Kits"
+    state: added
+    curation_note: 'V3 compound of "Ceiling Fan Light Kits"'
+  - term: "ceiling tile"
+    path: "Ceiling Tiles"
+    state: added
+    curation_note: 'V1 singular of "Ceiling Tiles"'
+  - term: "chair accessory"
+    path: "Chair Accessories"
+    state: added
+    curation_note: 'V1 singular of "Chair Accessories"'
+  - term: "chalkboard"
+    path: "Bulletin Boards, Whiteboards, Chalkboards"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bulletin Boards, Whiteboards, Chalkboards"'
+  - term: "champagne glass"
+    path: "Wine and Champagne Glasses"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Wine and Champagne Glasses"'
+  - term: "chandelier"
+    path: "Chandeliers"
+    state: added
+    curation_note: 'V1 singular of "Chandeliers"'
+  - term: "changing table"
+    path: "Changing Tables"
+    state: added
+    curation_note: 'V1 singular of "Changing Tables"'
+  - term: "changing table topper"
+    path: "Changing Table Toppers"
+    state: added
+    curation_note: 'V1 singular of "Changing Table Toppers"'
+  - term: "charger"
+    path: "Placemats, Chargers, & Napkins"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Placemats, Chargers, & Napkins"'
+  - term: "checker"
+    path: "Chess, Checkers, and Backgammon"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Chess, Checkers, and Backgammon"'
+  - term: "chess"
+    path: "Chess, Checkers, and Backgammon"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Chess, Checkers, and Backgammon"'
+  - term: "chest"
+    path: "Dressers & Chests"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dressers & Chests"'
+  - term: "chest"
+    path: "Kids Dressers & Chests"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Kids Dressers & Chests"'
+  - term: "chest"
+    path: "Utensil Crocks, Caddies, Chests and Spoon Rests"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Utensil Crocks, Caddies, Chests and Spoon Rests"'
+  - term: "chicken coop accessory"
+    path: "Chicken Coop Accessories"
+    state: added
+    curation_note: 'V1 singular of "Chicken Coop Accessories"'
+  - term: "chiller"
+    path: "Ice Buckets, Beverage Tubs & Chillers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ice Buckets, Beverage Tubs & Chillers"'
+  - term: "chime"
+    path: "Door Bells & Chimes"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Door Bells & Chimes"'
+  - term: "china cabinet"
+    path: "China Cabinets"
+    state: added
+    curation_note: 'V1 singular of "China Cabinets"'
+  - term: "christmas stocking"
+    path: "Christmas Stockings & Holders"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Christmas Stockings & Holders"'
+  - term: "christmas tree"
+    path: "Christmas Trees"
+    state: added
+    curation_note: 'V1 singular of "Christmas Trees"'
+  - term: "christmas tree skirt"
+    path: "Christmas Tree Skirts & Collars"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Christmas Tree Skirts & Collars"'
+  - term: "clamp"
+    path: "Clips/Clamps"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Clips/Clamps"'
+  - term: "classroom chair"
+    path: "Classroom Chairs"
+    state: added
+    curation_note: 'V1 singular of "Classroom Chairs"'
+  - term: "classroom decoration"
+    path: "Classroom Decorations"
+    state: added
+    curation_note: 'V1 singular of "Classroom Decorations"'
+  - term: "classroom desk"
+    path: "Classroom Desks"
+    state: added
+    curation_note: 'V1 singular of "Classroom Desks"'
+  - term: "climbing toy"
+    path: "Climbing Toys & Slides"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Climbing Toys & Slides"'
+  - term: "clip"
+    path: "Clips/Clamps"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Clips/Clamps"'
+  - term: "closet organiser accessory"
+    path: "Closet Organizer Accessories"
+    state: added
+    curation_note: 'V2 spelling of "Closet Organizer Accessories"'
+  - term: "closet organizer accessory"
+    path: "Closet Organizer Accessories"
+    state: added
+    curation_note: 'V1 singular of "Closet Organizer Accessories"'
+  - term: "closet storage"
+    path: "Closet Storage & Organization"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Closet Storage & Organization"'
+  - term: "clothing rack"
+    path: "Clothing & Garment Racks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Clothing & Garment Racks"'
+  - term: "co detector"
+    path: "Smoke & CO Detectors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Smoke & CO Detectors"'
+  - term: "coaster"
+    path: "Coasters & Trivets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coasters & Trivets"'
+  - term: "coat rack"
+    path: "Coat Racks and Hooks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coat Racks and Hooks"'
+  - term: "coatrack"
+    path: "Coat Racks and Hooks"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Coat Racks and Hooks"'
+  - term: "cobblestone"
+    path: "Pavers & Cobblestones"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pavers & Cobblestones"'
+  - term: "cocktail table"
+    path: "Coffee & Cocktail Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coffee & Cocktail Tables"'
+  - term: "coffee accessory"
+    path: "Coffee & Espresso Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coffee & Espresso Accessories"'
+  - term: "coffee grinder"
+    path: "Coffee Grinders"
+    state: added
+    curation_note: 'V1 singular of "Coffee Grinders"'
+  - term: "coffee maker"
+    path: "Coffee Makers"
+    state: added
+    curation_note: 'V1 singular of "Coffee Makers"'
+  - term: "coffee pod"
+    path: "Coffee Pods & K-Cups"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coffee Pods & K-Cups"'
+  - term: "coffee table"
+    path: "Coffee & Cocktail Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coffee & Cocktail Tables"'
+  - term: "coffee table book"
+    path: "Stationery & Coffee Table Books"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Stationery & Coffee Table Books"'
+  - term: "colander"
+    path: "Strainers, Colanders, & Salad Spinners"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Strainers, Colanders, & Salad Spinners"'
+  - term: "cold tea accessory"
+    path: "Hot / Cold Tea Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Hot / Cold Tea Accessories"'
+  - term: "collar"
+    path: "Christmas Tree Skirts & Collars"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Christmas Tree Skirts & Collars"'
+  - term: "comforter"
+    path: "Comforters & Duvet Fills"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Comforters & Duvet Fills"'
+  - term: "commercial desk"
+    path: "Commercial Desks"
+    state: added
+    curation_note: 'V1 singular of "Commercial Desks"'
+  - term: "commercial office chair"
+    path: "Commercial Office Chairs"
+    state: added
+    curation_note: 'V1 singular of "Commercial Office Chairs"'
+  - term: "commercial plumbing part"
+    path: "Commercial Plumbing Parts & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Commercial Plumbing Parts & Accessories"'
+  - term: "commercial work table"
+    path: "Commercial Work Tables"
+    state: added
+    curation_note: 'V1 singular of "Commercial Work Tables"'
+  - term: "commercial worktable"
+    path: "Commercial Work Tables"
+    state: added
+    curation_note: 'V3 compound of "Commercial Work Tables"'
+  - term: "compact fridge"
+    path: "Compact & Mini Fridges"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Compact & Mini Fridges"'
+  - term: "component"
+    path: "Fixture Parts And Components"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Fixture Parts And Components"'
+  - term: "computer mount"
+    path: "Computer Mounts"
+    state: added
+    curation_note: 'V1 singular of "Computer Mounts"'
+  - term: "computer table"
+    path: "Computer & Training Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Computer & Training Tables"'
+  - term: "conference table"
+    path: "Conference Tables"
+    state: added
+    curation_note: 'V1 singular of "Conference Tables"'
+  - term: "connector"
+    path: "Track Lighting Tracks, Rails & Connectors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Track Lighting Tracks, Rails & Connectors"'
+  - term: "console table"
+    path: "Sofa & Console Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Sofa & Console Tables"'
+  - term: "cookie decoration"
+    path: "Cake, Cookie, & Pastry Decoration"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cake, Cookie, & Pastry Decoration"'
+  - term: "cooking utensil"
+    path: "Cooking Utensils"
+    state: added
+    curation_note: 'V1 singular of "Cooking Utensils"'
+  - term: "cookware set"
+    path: "Cookware Sets"
+    state: added
+    curation_note: 'V1 singular of "Cookware Sets"'
+  - term: "cooler"
+    path: "Beverage Refrigerators & Coolers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Beverage Refrigerators & Coolers"'
+  - term: "cooler"
+    path: "Coolers"
+    state: added
+    curation_note: 'V1 singular of "Coolers"'
+  - term: "cooler"
+    path: "Picnic Baskets & Coolers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Picnic Baskets & Coolers"'
+  - term: "cover"
+    path: "Covers & Carry Bags"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Covers & Carry Bags"'
+  - term: "cover"
+    path: "Ironing Boards, Covers & Pads"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ironing Boards, Covers & Pads"'
+  - term: "cover"
+    path: "Lids & Covers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Lids & Covers"'
+  - term: "cradle"
+    path: "Bassinets & Cradles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bassinets & Cradles"'
+  - term: "craft table"
+    path: "Craft & Sewing Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Craft & Sewing Tables"'
+  - term: "crate"
+    path: "Crates and Carriers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Crates and Carriers"'
+  - term: "creamer"
+    path: "Creamers & Sugar Bowls"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Creamers & Sugar Bowls"'
+  - term: "crib"
+    path: "Cribs"
+    state: added
+    curation_note: 'V1 singular of "Cribs"'
+  - term: "crib bedding accessory"
+    path: "Crib Bedding Accessories"
+    state: added
+    curation_note: 'V1 singular of "Crib Bedding Accessories"'
+  - term: "crib bedding set"
+    path: "Crib Bedding Sets"
+    state: added
+    curation_note: 'V1 singular of "Crib Bedding Sets"'
+  - term: "crib conversion rail"
+    path: "Crib Conversion Rails"
+    state: added
+    curation_note: 'V1 singular of "Crib Conversion Rails"'
+  - term: "crib mattress"
+    path: "Crib Mattresses"
+    state: added
+    curation_note: 'V1 singular of "Crib Mattresses"'
+  - term: "crib sheet"
+    path: "Crib Sheets"
+    state: added
+    curation_note: 'V1 singular of "Crib Sheets"'
+  - term: "cupcake pan"
+    path: "Muffin & Cupcake Pans"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Muffin & Cupcake Pans"'
+  - term: "cupola"
+    path: "Cupolas & Weathervanes"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cupolas & Weathervanes"'
+  - term: "curtain"
+    path: "Curtains & Drapes"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Curtains & Drapes"'
+  - term: "curtain hardware"
+    path: "Curtain Hardware & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Curtain Hardware & Accessories"'
+  - term: "cutting board"
+    path: "Cutting Boards"
+    state: added
+    curation_note: 'V1 singular of "Cutting Boards"'
+  - term: "dart board"
+    path: "Dartboards And Cabinets"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Dartboards And Cabinets"'
+  - term: "dartboard"
+    path: "Dartboards And Cabinets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dartboards And Cabinets"'
+  - term: "day bed"
+    path: "Daybeds & Guest Beds"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Daybeds & Guest Beds"'
+  - term: "daybed"
+    path: "Daybeds & Guest Beds"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Daybeds & Guest Beds"'
+  - term: "deadbolt"
+    path: "Deadbolts"
+    state: added
+    curation_note: 'V1 singular of "Deadbolts"'
+  - term: "deck box"
+    path: "Deck Boxes"
+    state: added
+    curation_note: 'V1 singular of "Deck Boxes"'
+  - term: "decor"
+    path: "Holiday Accents & Decor"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Holiday Accents & Decor"'
+  - term: "decorative box"
+    path: "Decorative Boxes"
+    state: added
+    curation_note: 'V1 singular of "Decorative Boxes"'
+  - term: "decorative object"
+    path: "Decorative Objects"
+    state: added
+    curation_note: 'V1 singular of "Decorative Objects"'
+  - term: "decorative plate"
+    path: "Decorative Plates & Bowls"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Decorative Plates & Bowls"'
+  - term: "decorative torch"
+    path: "Decorative Torches"
+    state: added
+    curation_note: 'V1 singular of "Decorative Torches"'
+  - term: "decorative tray"
+    path: "Decorative Trays"
+    state: added
+    curation_note: 'V1 singular of "Decorative Trays"'
+  - term: "desk"
+    path: "Desks"
+    state: added
+    curation_note: 'V1 singular of "Desks"'
+  - term: "desk pad"
+    path: "Desktop Organizers & Desk Pads"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Desktop Organizers & Desk Pads"'
+  - term: "desk part"
+    path: "Desk Parts"
+    state: added
+    curation_note: 'V1 singular of "Desk Parts"'
+  - term: "desktop organiser"
+    path: "Desktop Organizers & Desk Pads"
+    state: added
+    row: 2
+    curation_note: 'V2 spelling of "Desktop Organizers & Desk Pads"'
+  - term: "desktop organizer"
+    path: "Desktop Organizers & Desk Pads"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Desktop Organizers & Desk Pads"'
+  - term: "diffuser"
+    path: "Scents & Diffusers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Scents & Diffusers"'
+  - term: "dimmer"
+    path: "Switches, Dimmers & Outlets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Switches, Dimmers & Outlets"'
+  - term: "dining bowl"
+    path: "Dining Bowls"
+    state: added
+    curation_note: 'V1 singular of "Dining Bowls"'
+  - term: "dining chair"
+    path: "Dining Chairs"
+    state: added
+    curation_note: 'V1 singular of "Dining Chairs"'
+  - term: "dining linen"
+    path: "Dining Linens"
+    state: added
+    curation_note: 'V1 singular of "Dining Linens"'
+  - term: "dining table"
+    path: "Dining Tables"
+    state: added
+    curation_note: 'V1 singular of "Dining Tables"'
+  - term: "dining table set"
+    path: "Dining Table Sets"
+    state: added
+    curation_note: 'V1 singular of "Dining Table Sets"'
+  - term: "dinnerware set"
+    path: "Dinnerware Sets & Place Settings"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dinnerware Sets & Place Settings"'
+  - term: "dispenser"
+    path: "Food Storage & Dispensers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Food Storage & Dispensers"'
+  - term: "dispenser"
+    path: "Water Coolers & Dispensers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Water Coolers & Dispensers"'
+  - term: "display case"
+    path: "Display Cases"
+    state: added
+    curation_note: 'V1 singular of "Display Cases"'
+  - term: "disposable party supply"
+    path: "Disposable Party Supplies"
+    state: added
+    curation_note: 'V1 singular of "Disposable Party Supplies"'
+  - term: "dog"
+    path: "Dog and Cat Bowls, Feeders & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dog and Cat Bowls, Feeders & Accessories"'
+  - term: "dog bed"
+    path: "Dog Beds & Mats"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dog Beds & Mats"'
+  - term: "dog blanket"
+    path: "Dog Blankets"
+    state: added
+    curation_note: 'V1 singular of "Dog Blankets"'
+  - term: "dollhouse"
+    path: "Dollhouses"
+    state: added
+    curation_note: 'V1 singular of "Dollhouses"'
+  - term: "dolly"
+    path: "Dollies"
+    state: added
+    curation_note: 'V1 singular of "Dollies"'
+  - term: "door"
+    path: "Fireplace Screens & Doors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Fireplace Screens & Doors"'
+  - term: "door bell"
+    path: "Door Bells & Chimes"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Door Bells & Chimes"'
+  - term: "door hardware accessory"
+    path: "Door Hardware Accessories"
+    state: added
+    curation_note: 'V1 singular of "Door Hardware Accessories"'
+  - term: "door hinge"
+    path: "Door Hinges"
+    state: added
+    curation_note: 'V1 singular of "Door Hinges"'
+  - term: "door knob"
+    path: "Door Knobs"
+    state: added
+    curation_note: 'V1 singular of "Door Knobs"'
+  - term: "door lever"
+    path: "Door Levers"
+    state: added
+    curation_note: 'V1 singular of "Door Levers"'
+  - term: "door stop"
+    path: "Door Stops"
+    state: added
+    curation_note: 'V1 singular of "Door Stops"'
+  - term: "doorbell"
+    path: "Door Bells & Chimes"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Door Bells & Chimes"'
+  - term: "doorknob"
+    path: "Door Knobs"
+    state: added
+    curation_note: 'V3 compound of "Door Knobs"'
+  - term: "doormat"
+    path: "Doormats"
+    state: added
+    curation_note: 'V1 singular of "Doormats"'
+  - term: "doorstop"
+    path: "Door Stops"
+    state: added
+    curation_note: 'V3 compound of "Door Stops"'
+  - term: "drain"
+    path: "Drains"
+    state: added
+    curation_note: 'V1 singular of "Drains"'
+  - term: "drape"
+    path: "Curtains & Drapes"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Curtains & Drapes"'
+  - term: "drawer accessory"
+    path: "Cabinet and Drawer Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cabinet and Drawer Accessories"'
+  - term: "drawer backplate"
+    path: "Cabinet and Drawer Backplates"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cabinet and Drawer Backplates"'
+  - term: "drawer knob"
+    path: "Cabinet and Drawer Knobs"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cabinet and Drawer Knobs"'
+  - term: "drawer organiser"
+    path: "Drawer Organizers"
+    state: added
+    curation_note: 'V2 spelling of "Drawer Organizers"'
+  - term: "drawer organizer"
+    path: "Drawer Organizers"
+    state: added
+    curation_note: 'V1 singular of "Drawer Organizers"'
+  - term: "drawer pull"
+    path: "Cabinet and Drawer Pulls"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cabinet and Drawer Pulls"'
+  - term: "dresser"
+    path: "Dressers & Chests"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dressers & Chests"'
+  - term: "dryer"
+    path: "Dryers"
+    state: added
+    curation_note: 'V1 singular of "Dryers"'
+  - term: "dryer set"
+    path: "Washer and Dryer Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Washer and Dryer Sets"'
+  - term: "drying rack"
+    path: "Drying Racks"
+    state: added
+    curation_note: 'V1 singular of "Drying Racks"'
+  - term: "dutch oven"
+    path: "Dutch Ovens & Braisers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dutch Ovens & Braisers"'
+  - term: "duvet fill"
+    path: "Comforters & Duvet Fills"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Comforters & Duvet Fills"'
+  - term: "electric fireplace"
+    path: "Electric & Alternative Fuel Fireplaces"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Electric & Alternative Fuel Fireplaces"'
+  - term: "electric grill"
+    path: "Electric Grills & Skillets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Electric Grills & Skillets"'
+  - term: "electric tea kettle"
+    path: "Stovetop & Electric Tea Kettles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Stovetop & Electric Tea Kettles"'
+  - term: "electric teakettle"
+    path: "Stovetop & Electric Tea Kettles"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Stovetop & Electric Tea Kettles"'
+  - term: "electronic door lock"
+    path: "Smart & Electronic Door Locks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Smart & Electronic Door Locks"'
+  - term: "electronic doorlock"
+    path: "Smart & Electronic Door Locks"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Smart & Electronic Door Locks"'
+  - term: "end table"
+    path: "End Tables"
+    state: added
+    curation_note: 'V1 singular of "End Tables"'
+  - term: "entertainment center"
+    path: "TV Stands & Entertainment Centers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "TV Stands & Entertainment Centers"'
+  - term: "entertainment centre"
+    path: "TV Stands & Entertainment Centers"
+    state: added
+    row: 2
+    curation_note: 'V2 spelling of "TV Stands & Entertainment Centers"'
+  - term: "entry set"
+    path: "Entry Sets"
+    state: added
+    curation_note: 'V1 singular of "Entry Sets"'
+  - term: "ergonomic accessory"
+    path: "Ergonomic Accessories"
+    state: added
+    curation_note: 'V1 singular of "Ergonomic Accessories"'
+  - term: "espresso accessory"
+    path: "Coffee & Espresso Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coffee & Espresso Accessories"'
+  - term: "espresso machine"
+    path: "Espresso Machines"
+    state: added
+    curation_note: 'V1 singular of "Espresso Machines"'
+  - term: "eye wash station"
+    path: "Eye Wash Stations"
+    state: added
+    curation_note: 'V1 singular of "Eye Wash Stations"'
+  - term: "eyewash station"
+    path: "Eye Wash Stations"
+    state: added
+    curation_note: 'V3 compound of "Eye Wash Stations"'
+  - term: "faux plant"
+    path: "Faux Plants and Trees"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Faux Plants and Trees"'
+  - term: "feeder"
+    path: "Dog and Cat Bowls, Feeders & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dog and Cat Bowls, Feeders & Accessories"'
+  - term: "fencing"
+    path: "Fencing & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Fencing & Accessories"'
+  - term: "filing accessory"
+    path: "Specialty Filing & Filing Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Specialty Filing & Filing Accessories"'
+  - term: "filing cabinet"
+    path: "Filing Cabinets"
+    state: added
+    curation_note: 'V1 singular of "Filing Cabinets"'
+  - term: "fireplace screen"
+    path: "Fireplace Screens & Doors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Fireplace Screens & Doors"'
+  - term: "fitness flooring"
+    path: "Fitness & Recreational Flooring"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Fitness & Recreational Flooring"'
+  - term: "fixture part"
+    path: "Fixture Parts And Components"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Fixture Parts And Components"'
+  - term: "flag"
+    path: "Flags"
+    state: added
+    curation_note: 'V1 singular of "Flags"'
+  - term: "flatware piece"
+    path: "Flatware & Silverware Serving Pieces"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Flatware & Silverware Serving Pieces"'
+  - term: "flatware piece"
+    path: "Flatware & Silverware Single Pieces"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Flatware & Silverware Single Pieces"'
+  - term: "flatware set"
+    path: "Flatware & Silverware Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Flatware & Silverware Sets"'
+  - term: "floor installation accessory"
+    path: "Floor Installation Accessories"
+    state: added
+    curation_note: 'V1 singular of "Floor Installation Accessories"'
+  - term: "floor lamp"
+    path: "Floor Lamps"
+    state: added
+    curation_note: 'V1 singular of "Floor Lamps"'
+  - term: "floor tile"
+    path: "Floor & Wall Tile"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Floor & Wall Tile"'
+  - term: "foam mattress"
+    path: "Foam and Latex Mattresses"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Foam and Latex Mattresses"'
+  - term: "folding chair"
+    path: "Folding Chairs"
+    state: added
+    curation_note: 'V1 singular of "Folding Chairs"'
+  - term: "folding table"
+    path: "Folding Tables"
+    state: added
+    curation_note: 'V1 singular of "Folding Tables"'
+  - term: "food marker"
+    path: "Napkin Rings, Place Card Holders & Food Markers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Napkin Rings, Place Card Holders & Food Markers"'
+  - term: "food service rack"
+    path: "Food Service Racks & Shelving"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Food Service Racks & Shelving"'
+  - term: "food steamer"
+    path: "Rice Cookers and Food Steamers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Rice Cookers and Food Steamers"'
+  - term: "food storage"
+    path: "Food Storage & Dispensers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Food Storage & Dispensers"'
+  - term: "foosball table"
+    path: "Foosball Tables"
+    state: added
+    curation_note: 'V1 singular of "Foosball Tables"'
+  - term: "fountain"
+    path: "Fountains"
+    state: added
+    curation_note: 'V1 singular of "Fountains"'
+  - term: "fountain accessory"
+    path: "Fountain Accessories"
+    state: added
+    curation_note: 'V1 singular of "Fountain Accessories"'
+  - term: "fry pan"
+    path: "Skillets & Fry Pans"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Skillets & Fry Pans"'
+  - term: "frypan"
+    path: "Skillets & Fry Pans"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Skillets & Fry Pans"'
+  - term: "funnel"
+    path: "Measuring Cups, Spoons, Scoops & Funnels"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Measuring Cups, Spoons, Scoops & Funnels"'
+  - term: "furniture cover"
+    path: "Furniture Covers"
+    state: added
+    curation_note: 'V1 singular of "Furniture Covers"'
+  - term: "furniture cushion"
+    path: "Furniture Cushions"
+    state: added
+    curation_note: 'V1 singular of "Furniture Cushions"'
+  - term: "furniture part"
+    path: "Furniture Parts"
+    state: added
+    curation_note: 'V1 singular of "Furniture Parts"'
+  - term: "futon"
+    path: "Futons"
+    state: added
+    curation_note: 'V1 singular of "Futons"'
+  - term: "futon frame"
+    path: "Futon Frames"
+    state: added
+    curation_note: 'V1 singular of "Futon Frames"'
+  - term: "futon mattress"
+    path: "Futon Mattresses"
+    state: added
+    curation_note: 'V1 singular of "Futon Mattresses"'
+  - term: "game chair"
+    path: "Game Chairs"
+    state: added
+    curation_note: 'V1 singular of "Game Chairs"'
+  - term: "game table accessory"
+    path: "Game Table Accessories"
+    state: added
+    curation_note: 'V1 singular of "Game Table Accessories"'
+  - term: "garage storage cabinet"
+    path: "Garage Storage Cabinets"
+    state: added
+    curation_note: 'V1 singular of "Garage Storage Cabinets"'
+  - term: "garden accent"
+    path: "Garden Accents"
+    state: added
+    curation_note: 'V1 singular of "Garden Accents"'
+  - term: "garden statue"
+    path: "Garden Statues"
+    state: added
+    curation_note: 'V1 singular of "Garden Statues"'
+  - term: "garland"
+    path: "Garlands & Swag"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Garlands & Swag"'
+  - term: "garment rack"
+    path: "Clothing & Garment Racks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Clothing & Garment Racks"'
+  - term: "gas fireplace"
+    path: "Gas Fireplaces"
+    state: added
+    curation_note: 'V1 singular of "Gas Fireplaces"'
+  - term: "gas grill"
+    path: "Gas Grills"
+    state: added
+    curation_note: 'V1 singular of "Gas Grills"'
+  - term: "gazebo"
+    path: "Canopies & Gazebos"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Canopies & Gazebos"'
+  - term: "glassware"
+    path: "Glassware & Barware"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Glassware & Barware"'
+  - term: "glider"
+    path: "Gliders"
+    state: added
+    curation_note: 'V1 singular of "Gliders"'
+  - term: "glider"
+    path: "Patio Rockers & Gliders"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Patio Rockers & Gliders"'
+  - term: "globe"
+    path: "Globes"
+    state: added
+    curation_note: 'V1 singular of "Globes"'
+  - term: "grab bar"
+    path: "Grab Bars"
+    state: added
+    curation_note: 'V1 singular of "Grab Bars"'
+  - term: "grater"
+    path: "Slicers, Peelers And Graters"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Slicers, Peelers And Graters"'
+  - term: "greenhouse"
+    path: "Greenhouses"
+    state: added
+    curation_note: 'V1 singular of "Greenhouses"'
+  - term: "greenhouse accessory"
+    path: "Greenhouse Accessories"
+    state: added
+    curation_note: 'V1 singular of "Greenhouse Accessories"'
+  - term: "griddle"
+    path: "Grill Pans & Griddles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Grill Pans & Griddles"'
+  - term: "grill pan"
+    path: "Grill Pans & Griddles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Grill Pans & Griddles"'
+  - term: "grill part"
+    path: "Grill Parts"
+    state: added
+    curation_note: 'V1 singular of "Grill Parts"'
+  - term: "grilling fuel"
+    path: "Grilling & Heating Fuels"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Grilling & Heating Fuels"'
+  - term: "grilling tool"
+    path: "Grilling Tools & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Grilling Tools & Accessories"'
+  - term: "grinders mill"
+    path: "Salt And Pepper Shakers / Grinders (Mills)"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Salt And Pepper Shakers / Grinders (Mills)"'
+  - term: "guest bed"
+    path: "Daybeds & Guest Beds"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Daybeds & Guest Beds"'
+  - term: "hall tree"
+    path: "Hall Trees"
+    state: added
+    curation_note: 'V1 singular of "Hall Trees"'
+  - term: "hammock"
+    path: "Hammocks"
+    state: added
+    curation_note: 'V1 singular of "Hammocks"'
+  - term: "hammock stand"
+    path: "Hammock Stands and Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Hammock Stands and Accessories"'
+  - term: "hamper"
+    path: "Hampers & Baskets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Hampers & Baskets"'
+  - term: "hanger"
+    path: "Hangers"
+    state: added
+    curation_note: 'V1 singular of "Hangers"'
+  - term: "headboard"
+    path: "Headboards"
+    state: added
+    curation_note: 'V1 singular of "Headboards"'
+  - term: "heating fuel"
+    path: "Grilling & Heating Fuels"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Grilling & Heating Fuels"'
+  - term: "holder"
+    path: "Christmas Stockings & Holders"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Christmas Stockings & Holders"'
+  - term: "holiday accent"
+    path: "Holiday Accents & Decor"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Holiday Accents & Decor"'
+  - term: "home theatre seating"
+    path: "Home Theater Seating"
+    state: added
+    curation_note: 'V2 spelling of "Home Theater Seating"'
+  - term: "hook"
+    path: "Coat Racks and Hooks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coat Racks and Hooks"'
+  - term: "hook"
+    path: "Hooks"
+    state: added
+    curation_note: 'V1 singular of "Hooks"'
+  - term: "hostess stand"
+    path: "Hostess Stands"
+    state: added
+    curation_note: 'V1 singular of "Hostess Stands"'
+  - term: "hot accessory"
+    path: "Hot / Cold Tea Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Hot / Cold Tea Accessories"'
+  - term: "hot plate"
+    path: "Burners & Hot Plates"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Burners & Hot Plates"'
+  - term: "hot tub"
+    path: "Hot Tubs"
+    state: added
+    curation_note: 'V1 singular of "Hot Tubs"'
+  - term: "hot tub accessory"
+    path: "Hot Tub Accessories"
+    state: added
+    curation_note: 'V1 singular of "Hot Tub Accessories"'
+  - term: "hotplate"
+    path: "Burners & Hot Plates"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Burners & Hot Plates"'
+  - term: "hybrid mattress"
+    path: "Hybrid Mattresses"
+    state: added
+    curation_note: 'V1 singular of "Hybrid Mattresses"'
+  - term: "ice bucket"
+    path: "Ice Buckets, Beverage Tubs & Chillers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ice Buckets, Beverage Tubs & Chillers"'
+  - term: "indoor chaise lounge"
+    path: "Indoor Chaise Lounges"
+    state: added
+    curation_note: 'V1 singular of "Indoor Chaise Lounges"'
+  - term: "inflatable slide"
+    path: "Bounce Houses & Inflatable Slides"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bounce Houses & Inflatable Slides"'
+  - term: "innerspring mattress"
+    path: "Innerspring Mattresses"
+    state: added
+    curation_note: 'V1 singular of "Innerspring Mattresses"'
+  - term: "institutional furniture part"
+    path: "Institutional Furniture Parts & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Institutional Furniture Parts & Accessories"'
+  - term: "interior door"
+    path: "Interior Doors"
+    state: added
+    curation_note: 'V1 singular of "Interior Doors"'
+  - term: "ironing board"
+    path: "Ironing Boards, Covers & Pads"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ironing Boards, Covers & Pads"'
+  - term: "jar"
+    path: "Canisters & Jars"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Canisters & Jars"'
+  - term: "jar"
+    path: "Vases, Urns, Jars, & Bottles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Vases, Urns, Jars, & Bottles"'
+  - term: "jewelry armoire"
+    path: "Jewelry Armoires"
+    state: added
+    curation_note: 'V1 singular of "Jewelry Armoires"'
+  - term: "jewelry box"
+    path: "Jewelry Boxes"
+    state: added
+    curation_note: 'V1 singular of "Jewelry Boxes"'
+  - term: "k-cups"
+    path: "Coffee Pods & K-Cups"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coffee Pods & K-Cups"'
+  - term: "key organiser"
+    path: "Key Organizers"
+    state: added
+    curation_note: 'V2 spelling of "Key Organizers"'
+  - term: "key organiser"
+    path: "Wall Organizers, Wall Baskets, and Key Organizers"
+    state: added
+    row: 2
+    curation_note: 'V2 spelling of "Wall Organizers, Wall Baskets, and Key Organizers"'
+  - term: "key organizer"
+    path: "Key Organizers"
+    state: added
+    curation_note: 'V1 singular of "Key Organizers"'
+  - term: "key organizer"
+    path: "Wall Organizers, Wall Baskets, and Key Organizers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Wall Organizers, Wall Baskets, and Key Organizers"'
+  - term: "kids armoire"
+    path: "Kids Armoires"
+    state: added
+    curation_note: 'V1 singular of "Kids Armoires"'
+  - term: "kids bed"
+    path: "Kids Beds"
+    state: added
+    curation_note: 'V1 singular of "Kids Beds"'
+  - term: "kids bookcase"
+    path: "Kids Bookcases"
+    state: added
+    curation_note: 'V1 singular of "Kids Bookcases"'
+  - term: "kids chair"
+    path: "Kids Chairs"
+    state: added
+    curation_note: 'V1 singular of "Kids Chairs"'
+  - term: "kids desk"
+    path: "Kids Desks"
+    state: added
+    curation_note: 'V1 singular of "Kids Desks"'
+  - term: "kids dresser"
+    path: "Kids Dressers & Chests"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Kids Dressers & Chests"'
+  - term: "kids headboard"
+    path: "Kids Headboards"
+    state: added
+    curation_note: 'V1 singular of "Kids Headboards"'
+  - term: "kids table"
+    path: "Kids Tables and Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Kids Tables and Sets"'
+  - term: "kitchen apron"
+    path: "Kitchen Aprons"
+    state: added
+    curation_note: 'V1 singular of "Kitchen Aprons"'
+  - term: "kitchen curtain"
+    path: "Valances & Kitchen Curtains"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Valances & Kitchen Curtains"'
+  - term: "kitchen faucet"
+    path: "Kitchen Faucets"
+    state: added
+    curation_note: 'V1 singular of "Kitchen Faucets"'
+  - term: "kitchen gadget"
+    path: "Kitchen Gadgets"
+    state: added
+    curation_note: 'V1 singular of "Kitchen Gadgets"'
+  - term: "kitchen island"
+    path: "Kitchen Islands"
+    state: added
+    curation_note: 'V1 singular of "Kitchen Islands"'
+  - term: "kitchen mat"
+    path: "Kitchen Mats"
+    state: added
+    curation_note: 'V1 singular of "Kitchen Mats"'
+  - term: "kitchen scissors"
+    path: "Open Stock Knives and Kitchen Scissors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Open Stock Knives and Kitchen Scissors"'
+  - term: "kitchen sink"
+    path: "Kitchen Sinks"
+    state: added
+    curation_note: 'V1 singular of "Kitchen Sinks"'
+  - term: "kitchen sink accessory"
+    path: "Kitchen Sink Accessories"
+    state: added
+    curation_note: 'V1 singular of "Kitchen Sink Accessories"'
+  - term: "kitchen towel"
+    path: "Kitchen Towels"
+    state: added
+    curation_note: 'V1 singular of "Kitchen Towels"'
+  - term: "knife set"
+    path: "Knife Sets"
+    state: added
+    curation_note: 'V1 singular of "Knife Sets"'
+  - term: "lamp"
+    path: "Outdoor Lanterns & Lamps"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Outdoor Lanterns & Lamps"'
+  - term: "landscaping screen"
+    path: "Landscaping Screens & Bridges"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Landscaping Screens & Bridges"'
+  - term: "large appliance accessory"
+    path: "Large Appliance Accessories"
+    state: added
+    curation_note: 'V1 singular of "Large Appliance Accessories"'
+  - term: "latex mattress"
+    path: "Foam and Latex Mattresses"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Foam and Latex Mattresses"'
+  - term: "laundry accessory"
+    path: "Laundry Accessories"
+    state: added
+    curation_note: 'V1 singular of "Laundry Accessories"'
+  - term: "laundry accessory"
+    path: "Laundry Accessories & Storage"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Laundry Accessories & Storage"'
+  - term: "lawn chair"
+    path: "Lawn and Beach Chairs"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Lawn and Beach Chairs"'
+  - term: "lawn game"
+    path: "Lawn Games"
+    state: added
+    curation_note: 'V1 singular of "Lawn Games"'
+  - term: "le creuset - shop by colour"
+    path: "Le Creuset - Shop By Color"
+    state: added
+    curation_note: 'V2 spelling of "Le Creuset - Shop By Color"'
+  - term: "lectern"
+    path: "Lecterns & Podiums"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Lecterns & Podiums"'
+  - term: "lettering"
+    path: "Address Plaques & Lettering"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Address Plaques & Lettering"'
+  - term: "licensed product"
+    path: "Licensed Products"
+    state: added
+    curation_note: 'V1 singular of "Licensed Products"'
+  - term: "lid"
+    path: "Lids & Covers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Lids & Covers"'
+  - term: "life sise cutout"
+    path: "Life Size Cutouts"
+    state: added
+    curation_note: 'V2 spelling of "Life Size Cutouts"'
+  - term: "life size cutout"
+    path: "Life Size Cutouts"
+    state: added
+    curation_note: 'V1 singular of "Life Size Cutouts"'
+  - term: "light bulb"
+    path: "Light Bulbs"
+    state: added
+    curation_note: 'V1 singular of "Light Bulbs"'
+  - term: "lightbulb"
+    path: "Light Bulbs"
+    state: added
+    curation_note: 'V3 compound of "Light Bulbs"'
+  - term: "lighting accessory"
+    path: "Lighting Accessories"
+    state: added
+    curation_note: 'V1 singular of "Lighting Accessories"'
+  - term: "lighting shade"
+    path: "Lighting Shades"
+    state: added
+    curation_note: 'V1 singular of "Lighting Shades"'
+  - term: "live plant"
+    path: "Live Plants and Trees"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Live Plants and Trees"'
+  - term: "living room set"
+    path: "Living Room Sets"
+    state: added
+    curation_note: 'V1 singular of "Living Room Sets"'
+  - term: "living room table set"
+    path: "Living Room Table Sets"
+    state: added
+    curation_note: 'V1 singular of "Living Room Table Sets"'
+  - term: "loaf pan"
+    path: "Bread & Loaf Pans"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bread & Loaf Pans"'
+  - term: "locker"
+    path: "Lockers"
+    state: added
+    curation_note: 'V1 singular of "Lockers"'
+  - term: "locker accessory"
+    path: "Locker Accessories"
+    state: added
+    curation_note: 'V1 singular of "Locker Accessories"'
+  - term: "love seat"
+    path: "Reception Sofas & Loveseats"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Reception Sofas & Loveseats"'
+  - term: "loveseat"
+    path: "Reception Sofas & Loveseats"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Reception Sofas & Loveseats"'
+  - term: "luggage rack"
+    path: "Luggage Racks"
+    state: added
+    curation_note: 'V1 singular of "Luggage Racks"'
+  - term: "mailbox"
+    path: "Mailboxes"
+    state: added
+    curation_note: 'V1 singular of "Mailboxes"'
+  - term: "mailroom table"
+    path: "Mailroom Tables"
+    state: added
+    curation_note: 'V1 singular of "Mailroom Tables"'
+  - term: "makeup vanity"
+    path: "Makeup Vanities"
+    state: added
+    curation_note: 'V1 singular of "Makeup Vanities"'
+  - term: "mantel"
+    path: "Mantels"
+    state: added
+    curation_note: 'V1 singular of "Mantels"'
+  - term: "mantel clock"
+    path: "Mantel & Tabletop Clocks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mantel & Tabletop Clocks"'
+  - term: "map"
+    path: "Maps & Atlases"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Maps & Atlases"'
+  - term: "massage chair"
+    path: "Massage Chairs"
+    state: added
+    curation_note: 'V1 singular of "Massage Chairs"'
+  - term: "massage therapy product"
+    path: "Massage Therapy Products"
+    state: added
+    curation_note: 'V1 singular of "Massage Therapy Products"'
+  - term: "mat"
+    path: "Bath Rugs & Mats"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bath Rugs & Mats"'
+  - term: "mat"
+    path: "Dog Beds & Mats"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dog Beds & Mats"'
+  - term: "mattress cover"
+    path: "Mattress Covers and Protectors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mattress Covers and Protectors"'
+  - term: "mattress foundation"
+    path: "Mattress Foundations"
+    state: added
+    curation_note: 'V1 singular of "Mattress Foundations"'
+  - term: "mattress topper"
+    path: "Mattress Toppers and Pads"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mattress Toppers and Pads"'
+  - term: "measuring cup"
+    path: "Measuring Cups, Spoons, Scoops & Funnels"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Measuring Cups, Spoons, Scoops & Funnels"'
+  - term: "meat preparation tool"
+    path: "Poultry & Meat Preparation Tools"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Poultry & Meat Preparation Tools"'
+  - term: "medicine cabinet"
+    path: "Medicine Cabinets"
+    state: added
+    curation_note: 'V1 singular of "Medicine Cabinets"'
+  - term: "memo board"
+    path: "Memo Boards"
+    state: added
+    curation_note: 'V1 singular of "Memo Boards"'
+  - term: "memory album"
+    path: "Picture & Memory Albums"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Picture & Memory Albums"'
+  - term: "microfridge combo unit"
+    path: "Microfridge Combo Units"
+    state: added
+    curation_note: 'V1 singular of "Microfridge Combo Units"'
+  - term: "millwork"
+    path: "Molding & Millwork"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Molding & Millwork"'
+  - term: "mini fridge"
+    path: "Compact & Mini Fridges"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Compact & Mini Fridges"'
+  - term: "mixer"
+    path: "Mixers & Mixer Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mixers & Mixer Accessories"'
+  - term: "mixer accessory"
+    path: "Mixers & Mixer Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mixers & Mixer Accessories"'
+  - term: "mixing bowl"
+    path: "Mixing Bowls"
+    state: added
+    curation_note: 'V1 singular of "Mixing Bowls"'
+  - term: "mobile"
+    path: "Mobiles"
+    state: added
+    curation_note: 'V1 singular of "Mobiles"'
+  - term: "molding"
+    path: "Molding & Millwork"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Molding & Millwork"'
+  - term: "muffin pan"
+    path: "Muffin & Cupcake Pans"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Muffin & Cupcake Pans"'
+  - term: "mug"
+    path: "Mugs & Teacups"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mugs & Teacups"'
+  - term: "multi game table"
+    path: "Multi Game Tables"
+    state: added
+    curation_note: 'V1 singular of "Multi Game Tables"'
+  - term: "multi-pots"
+    path: "Stock Pots, Soup Pots and Multi-Pots"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Stock Pots, Soup Pots and Multi-Pots"'
+  - term: "nap mat"
+    path: "Nap Mats & Baby Playmats"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Nap Mats & Baby Playmats"'
+  - term: "napkin"
+    path: "Placemats, Chargers, & Napkins"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Placemats, Chargers, & Napkins"'
+  - term: "napkin holder"
+    path: "Napkin Holders & Paper Towel Holders"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Napkin Holders & Paper Towel Holders"'
+  - term: "napkin ring"
+    path: "Napkin Rings, Place Card Holders & Food Markers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Napkin Rings, Place Card Holders & Food Markers"'
+  - term: "night light"
+    path: "Night Lights"
+    state: added
+    curation_note: 'V1 singular of "Night Lights"'
+  - term: "nursery furniture set"
+    path: "Nursery Furniture Sets"
+    state: added
+    curation_note: 'V1 singular of "Nursery Furniture Sets"'
+  - term: "office chair"
+    path: "Office Chairs"
+    state: added
+    curation_note: 'V1 singular of "Office Chairs"'
+  - term: "office partition"
+    path: "Office Partitions"
+    state: added
+    curation_note: 'V1 singular of "Office Partitions"'
+  - term: "office set"
+    path: "Office Sets"
+    state: added
+    curation_note: 'V1 singular of "Office Sets"'
+  - term: "office stool"
+    path: "Office Stools"
+    state: added
+    curation_note: 'V1 singular of "Office Stools"'
+  - term: "office storage cabinet"
+    path: "Office Storage Cabinets"
+    state: added
+    curation_note: 'V1 singular of "Office Storage Cabinets"'
+  - term: "open stock knife"
+    path: "Open Stock Knives and Kitchen Scissors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Open Stock Knives and Kitchen Scissors"'
+  - term: "organiser"
+    path: "Toy Boxes and Organizers"
+    state: added
+    row: 2
+    curation_note: 'V2 spelling of "Toy Boxes and Organizers"'
+  - term: "organization"
+    path: "Closet Storage & Organization"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Closet Storage & Organization"'
+  - term: "organizer"
+    path: "Toy Boxes and Organizers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Toy Boxes and Organizers"'
+  - term: "ornament"
+    path: "Ornaments & Tree Décor"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ornaments & Tree Décor"'
+  - term: "ottoman"
+    path: "Ottomans"
+    state: added
+    curation_note: 'V1 singular of "Ottomans"'
+  - term: "outdoor conversation set"
+    path: "Outdoor Conversation Sets"
+    state: added
+    curation_note: 'V1 singular of "Outdoor Conversation Sets"'
+  - term: "outdoor deck tile"
+    path: "Outdoor Deck Tiles"
+    state: added
+    curation_note: 'V1 singular of "Outdoor Deck Tiles"'
+  - term: "outdoor decoration"
+    path: "Outdoor Decorations"
+    state: added
+    curation_note: 'V1 singular of "Outdoor Decorations"'
+  - term: "outdoor fireplace"
+    path: "Outdoor Fireplaces"
+    state: added
+    curation_note: 'V1 singular of "Outdoor Fireplaces"'
+  - term: "outdoor flush mount"
+    path: "Outdoor Flush Mounts"
+    state: added
+    curation_note: 'V1 singular of "Outdoor Flush Mounts"'
+  - term: "outdoor hanging light"
+    path: "Outdoor Hanging Lights"
+    state: added
+    curation_note: 'V1 singular of "Outdoor Hanging Lights"'
+  - term: "outdoor kitchen"
+    path: "Outdoor Kitchens"
+    state: added
+    curation_note: 'V1 singular of "Outdoor Kitchens"'
+  - term: "outdoor lantern"
+    path: "Outdoor Lanterns & Lamps"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Outdoor Lanterns & Lamps"'
+  - term: "outdoor sink"
+    path: "Outdoor Sinks & Bar Centers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Outdoor Sinks & Bar Centers"'
+  - term: "outdoor wall light"
+    path: "Outdoor Wall Lights"
+    state: added
+    curation_note: 'V1 singular of "Outdoor Wall Lights"'
+  - term: "outlet"
+    path: "Switches, Dimmers & Outlets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Switches, Dimmers & Outlets"'
+  - term: "pad"
+    path: "Ironing Boards, Covers & Pads"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ironing Boards, Covers & Pads"'
+  - term: "pad"
+    path: "Mattress Toppers and Pads"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mattress Toppers and Pads"'
+  - term: "pan"
+    path: "Pizza Stones, Pans & Peels"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pizza Stones, Pans & Peels"'
+  - term: "panel hardware accessory"
+    path: "Partition & Panel Hardware Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Partition & Panel Hardware Accessories"'
+  - term: "pantry cabinet"
+    path: "Pantry Cabinets"
+    state: added
+    curation_note: 'V1 singular of "Pantry Cabinets"'
+  - term: "paper towel holder"
+    path: "Napkin Holders & Paper Towel Holders"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Napkin Holders & Paper Towel Holders"'
+  - term: "part"
+    path: "Cart Accessories & Parts"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cart Accessories & Parts"'
+  - term: "partition accessory"
+    path: "Partition & Panel Hardware Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Partition & Panel Hardware Accessories"'
+  - term: "pasta maker"
+    path: "Pasta Makers & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pasta Makers & Accessories"'
+  - term: "pastry decoration"
+    path: "Cake, Cookie, & Pastry Decoration"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cake, Cookie, & Pastry Decoration"'
+  - term: "patio bar set"
+    path: "Patio Bar Sets"
+    state: added
+    curation_note: 'V1 singular of "Patio Bar Sets"'
+  - term: "patio bar stool"
+    path: "Patio Bar Stools"
+    state: added
+    curation_note: 'V1 singular of "Patio Bar Stools"'
+  - term: "patio bench"
+    path: "Patio Benches"
+    state: added
+    curation_note: 'V1 singular of "Patio Benches"'
+  - term: "patio chaise lounge"
+    path: "Patio Chaise Lounges"
+    state: added
+    curation_note: 'V1 singular of "Patio Chaise Lounges"'
+  - term: "patio dining chair"
+    path: "Patio Dining Chairs"
+    state: added
+    curation_note: 'V1 singular of "Patio Dining Chairs"'
+  - term: "patio dining set"
+    path: "Patio Dining Sets"
+    state: added
+    curation_note: 'V1 singular of "Patio Dining Sets"'
+  - term: "patio lounge chair"
+    path: "Patio Lounge Chairs"
+    state: added
+    curation_note: 'V1 singular of "Patio Lounge Chairs"'
+  - term: "patio ottoman"
+    path: "Patio Ottomans"
+    state: added
+    curation_note: 'V1 singular of "Patio Ottomans"'
+  - term: "patio rocker"
+    path: "Patio Rockers & Gliders"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Patio Rockers & Gliders"'
+  - term: "patio sofa"
+    path: "Patio Sofas"
+    state: added
+    curation_note: 'V1 singular of "Patio Sofas"'
+  - term: "patio table"
+    path: "Patio Tables"
+    state: added
+    curation_note: 'V1 singular of "Patio Tables"'
+  - term: "patio umbrella"
+    path: "Patio Umbrellas"
+    state: added
+    curation_note: 'V1 singular of "Patio Umbrellas"'
+  - term: "patio umbrella accessory"
+    path: "Patio Umbrella Accessories"
+    state: added
+    curation_note: 'V1 singular of "Patio Umbrella Accessories"'
+  - term: "patio umbrella stand"
+    path: "Patio Umbrella Stands & Bases"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Patio Umbrella Stands & Bases"'
+  - term: "pavers"
+    path: "Pavers & Cobblestones"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pavers & Cobblestones"'
+  - term: "peel"
+    path: "Pizza Stones, Pans & Peels"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pizza Stones, Pans & Peels"'
+  - term: "peel tile"
+    path: "Peel and Stick Backsplash Tile"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Peel and Stick Backsplash Tile"'
+  - term: "peeler"
+    path: "Slicers, Peelers And Graters"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Slicers, Peelers And Graters"'
+  - term: "pegboard"
+    path: "Slatwalls & Pegboards"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Slatwalls & Pegboards"'
+  - term: "pegboard accessory"
+    path: "Slatwall & Pegboard Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Slatwall & Pegboard Accessories"'
+  - term: "pendant light"
+    path: "Pendant Lights"
+    state: added
+    curation_note: 'V1 singular of "Pendant Lights"'
+  - term: "pepper shaker"
+    path: "Salt And Pepper Shakers / Grinders (Mills)"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Salt And Pepper Shakers / Grinders (Mills)"'
+  - term: "pergola"
+    path: "Pergolas"
+    state: added
+    curation_note: 'V1 singular of "Pergolas"'
+  - term: "pet crate"
+    path: "Pet Crate & Carrier Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pet Crate & Carrier Accessories"'
+  - term: "pet gate"
+    path: "Pet Gates"
+    state: added
+    curation_note: 'V1 singular of "Pet Gates"'
+  - term: "picnic basket"
+    path: "Picnic Baskets & Coolers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Picnic Baskets & Coolers"'
+  - term: "picture album"
+    path: "Picture & Memory Albums"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Picture & Memory Albums"'
+  - term: "picture frame"
+    path: "Picture Frames"
+    state: added
+    curation_note: 'V1 singular of "Picture Frames"'
+  - term: "pizza stone"
+    path: "Pizza Stones, Pans & Peels"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pizza Stones, Pans & Peels"'
+  - term: "place card holder"
+    path: "Napkin Rings, Place Card Holders & Food Markers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Napkin Rings, Place Card Holders & Food Markers"'
+  - term: "place cardholder"
+    path: "Napkin Rings, Place Card Holders & Food Markers"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Napkin Rings, Place Card Holders & Food Markers"'
+  - term: "place setting"
+    path: "Dinnerware Sets & Place Settings"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Dinnerware Sets & Place Settings"'
+  - term: "placemats"
+    path: "Placemats, Chargers, & Napkins"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Placemats, Chargers, & Napkins"'
+  - term: "plant table"
+    path: "Plant & Telephone Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Plant & Telephone Tables"'
+  - term: "planter"
+    path: "Planters"
+    state: added
+    curation_note: 'V1 singular of "Planters"'
+  - term: "planter accessory"
+    path: "Planter Accessories"
+    state: added
+    curation_note: 'V1 singular of "Planter Accessories"'
+  - term: "plate"
+    path: "Plates & Saucers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Plates & Saucers"'
+  - term: "platter"
+    path: "Serving Dishes & Platters"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Serving Dishes & Platters"'
+  - term: "play kitchen set"
+    path: "Play Kitchen Sets"
+    state: added
+    curation_note: 'V1 singular of "Play Kitchen Sets"'
+  - term: "play tent"
+    path: "Playhouses & Play Tents"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Playhouses & Play Tents"'
+  - term: "playcenters"
+    path: "Bird Play Stand & Playcenters"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bird Play Stand & Playcenters"'
+  - term: "playground"
+    path: "Swing Sets & Playgrounds"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Swing Sets & Playgrounds"'
+  - term: "playhouse"
+    path: "Playhouses & Play Tents"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Playhouses & Play Tents"'
+  - term: "playpen"
+    path: "Cat Cages & Playpens"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cat Cages & Playpens"'
+  - term: "plunger"
+    path: "Toilet Brushes & Plungers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Toilet Brushes & Plungers"'
+  - term: "podium"
+    path: "Lecterns & Podiums"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Lecterns & Podiums"'
+  - term: "poker table"
+    path: "Poker & Casino Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Poker & Casino Tables"'
+  - term: "porch swing"
+    path: "Porch Swings"
+    state: added
+    curation_note: 'V1 singular of "Porch Swings"'
+  - term: "portable electronic mount"
+    path: "Portable Electronic Mounts"
+    state: added
+    curation_note: 'V1 singular of "Portable Electronic Mounts"'
+  - term: "portable fan"
+    path: "Portable Fans"
+    state: added
+    curation_note: 'V1 singular of "Portable Fans"'
+  - term: "post lantern"
+    path: "Post Lanterns"
+    state: added
+    curation_note: 'V1 singular of "Post Lanterns"'
+  - term: "pot rack"
+    path: "Pot Racks"
+    state: added
+    curation_note: 'V1 singular of "Pot Racks"'
+  - term: "potholder"
+    path: "Potholders"
+    state: added
+    curation_note: 'V1 singular of "Potholders"'
+  - term: "potting bench"
+    path: "Potting Benches & Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Potting Benches & Tables"'
+  - term: "poultry tool"
+    path: "Poultry & Meat Preparation Tools"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Poultry & Meat Preparation Tools"'
+  - term: "projector"
+    path: "Projectors"
+    state: added
+    curation_note: 'V1 singular of "Projectors"'
+  - term: "projector screen"
+    path: "Projector Screens"
+    state: added
+    curation_note: 'V1 singular of "Projector Screens"'
+  - term: "protection plan"
+    path: "Protection Plans"
+    state: added
+    curation_note: 'V1 singular of "Protection Plans"'
+  - term: "protector"
+    path: "Mattress Covers and Protectors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mattress Covers and Protectors"'
+  - term: "pub"
+    path: "Pub/Bar Tables & Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pub/Bar Tables & Sets"'
+  - term: "rack"
+    path: "Shelving & Racks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shelving & Racks"'
+  - term: "rack"
+    path: "Spice Jars & Racks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Spice Jars & Racks"'
+  - term: "rack"
+    path: "Towel Bars, Racks, and Stands"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Towel Bars, Racks, and Stands"'
+  - term: "rackmount accessory"
+    path: "Rackmounts & Rackmount Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Rackmounts & Rackmount Accessories"'
+  - term: "rackmounts accessory"
+    path: "Rackmounts & Rackmount Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Rackmounts & Rackmount Accessories"'
+  - term: "rail"
+    path: "Track Lighting Tracks, Rails & Connectors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Track Lighting Tracks, Rails & Connectors"'
+  - term: "rain barrel"
+    path: "Rain Barrels"
+    state: added
+    curation_note: 'V1 singular of "Rain Barrels"'
+  - term: "ramp"
+    path: "Ramps"
+    state: added
+    curation_note: 'V1 singular of "Ramps"'
+  - term: "range"
+    path: "Ranges"
+    state: added
+    curation_note: 'V1 singular of "Ranges"'
+  - term: "range hood"
+    path: "Range Hoods"
+    state: added
+    curation_note: 'V1 singular of "Range Hoods"'
+  - term: "reception bench"
+    path: "Reception Benches"
+    state: added
+    curation_note: 'V1 singular of "Reception Benches"'
+  - term: "reception desk"
+    path: "Reception Desks"
+    state: added
+    curation_note: 'V1 singular of "Reception Desks"'
+  - term: "reception seating chair"
+    path: "Reception Seating Chairs"
+    state: added
+    curation_note: 'V1 singular of "Reception Seating Chairs"'
+  - term: "reception set"
+    path: "Reception Sets"
+    state: added
+    curation_note: 'V1 singular of "Reception Sets"'
+  - term: "reception sofa"
+    path: "Reception Sofas & Loveseats"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Reception Sofas & Loveseats"'
+  - term: "recessed lighting kit"
+    path: "Recessed Lighting Kits"
+    state: added
+    curation_note: 'V1 singular of "Recessed Lighting Kits"'
+  - term: "recliner"
+    path: "Recliners"
+    state: added
+    curation_note: 'V1 singular of "Recliners"'
+  - term: "recreational flooring"
+    path: "Fitness & Recreational Flooring"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Fitness & Recreational Flooring"'
+  - term: "recycling"
+    path: "Trash Cans & Recycling"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Trash Cans & Recycling"'
+  - term: "refrigerator"
+    path: "Refrigerators"
+    state: added
+    curation_note: 'V1 singular of "Refrigerators"'
+  - term: "restaurant table"
+    path: "Restaurant Tables"
+    state: added
+    curation_note: 'V1 singular of "Restaurant Tables"'
+  - term: "restaurant table base"
+    path: "Restaurant Table Bases"
+    state: added
+    curation_note: 'V1 singular of "Restaurant Table Bases"'
+  - term: "restaurant table top"
+    path: "Restaurant Table Tops"
+    state: added
+    curation_note: 'V1 singular of "Restaurant Table Tops"'
+  - term: "restaurant tabletop"
+    path: "Restaurant Table Tops"
+    state: added
+    curation_note: 'V3 compound of "Restaurant Table Tops"'
+  - term: "rice cooker"
+    path: "Rice Cookers and Food Steamers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Rice Cookers and Food Steamers"'
+  - term: "ride-on toy"
+    path: "Ride-On Toys"
+    state: added
+    curation_note: 'V1 singular of "Ride-On Toys"'
+  - term: "roasting pan"
+    path: "Roasting Pans"
+    state: added
+    curation_note: 'V1 singular of "Roasting Pans"'
+  - term: "robe hook"
+    path: "Towel & Robe Hooks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Towel & Robe Hooks"'
+  - term: "rocking chair"
+    path: "Rocking Chairs"
+    state: added
+    curation_note: 'V1 singular of "Rocking Chairs"'
+  - term: "rocking horse"
+    path: "Rocking Horses"
+    state: added
+    curation_note: 'V1 singular of "Rocking Horses"'
+  - term: "rolling pin"
+    path: "Rolling Pins"
+    state: added
+    curation_note: 'V1 singular of "Rolling Pins"'
+  - term: "room divider"
+    path: "Room Dividers"
+    state: added
+    curation_note: 'V1 singular of "Room Dividers"'
+  - term: "rug pad"
+    path: "Rug Pads"
+    state: added
+    curation_note: 'V1 singular of "Rug Pads"'
+  - term: "safe"
+    path: "Safes"
+    state: added
+    curation_note: 'V1 singular of "Safes"'
+  - term: "safety gate"
+    path: "Safety Gates"
+    state: added
+    curation_note: 'V1 singular of "Safety Gates"'
+  - term: "salad spinner"
+    path: "Strainers, Colanders, & Salad Spinners"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Strainers, Colanders, & Salad Spinners"'
+  - term: "salt mill"
+    path: "Salt And Pepper Shakers / Grinders (Mills)"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Salt And Pepper Shakers / Grinders (Mills)"'
+  - term: "sand toy"
+    path: "Sandboxes & Sand Toys"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Sandboxes & Sand Toys"'
+  - term: "sandbox"
+    path: "Sandboxes & Sand Toys"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Sandboxes & Sand Toys"'
+  - term: "saucepan"
+    path: "Saucepans And Sauciers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Saucepans And Sauciers"'
+  - term: "saucer"
+    path: "Plates & Saucers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Plates & Saucers"'
+  - term: "sauciers"
+    path: "Saucepans And Sauciers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Saucepans And Sauciers"'
+  - term: "sauna"
+    path: "Saunas"
+    state: added
+    curation_note: 'V1 singular of "Saunas"'
+  - term: "sauna accessory"
+    path: "Sauna Accessories"
+    state: added
+    curation_note: 'V1 singular of "Sauna Accessories"'
+  - term: "saute pan"
+    path: "Saute Pans"
+    state: added
+    curation_note: 'V1 singular of "Saute Pans"'
+  - term: "scent"
+    path: "Scents & Diffusers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Scents & Diffusers"'
+  - term: "science table"
+    path: "Science Tables"
+    state: added
+    curation_note: 'V1 singular of "Science Tables"'
+  - term: "scoop"
+    path: "Measuring Cups, Spoons, Scoops & Funnels"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Measuring Cups, Spoons, Scoops & Funnels"'
+  - term: "screen accessory"
+    path: "Screen Accessories"
+    state: added
+    curation_note: 'V1 singular of "Screen Accessories"'
+  - term: "sectional"
+    path: "Sectionals"
+    state: added
+    curation_note: 'V1 singular of "Sectionals"'
+  - term: "serving bowl"
+    path: "Serving Bowls"
+    state: added
+    curation_note: 'V1 singular of "Serving Bowls"'
+  - term: "serving dish"
+    path: "Serving Dishes & Platters"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Serving Dishes & Platters"'
+  - term: "set"
+    path: "Kids Tables and Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Kids Tables and Sets"'
+  - term: "set"
+    path: "Pub/Bar Tables & Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Pub/Bar Tables & Sets"'
+  - term: "sewing table"
+    path: "Craft & Sewing Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Craft & Sewing Tables"'
+  - term: "shade"
+    path: "Blinds and Shades"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Blinds and Shades"'
+  - term: "shade accessory"
+    path: "Shade Accessories"
+    state: added
+    curation_note: 'V1 singular of "Shade Accessories"'
+  - term: "shed"
+    path: "Sheds"
+    state: added
+    curation_note: 'V1 singular of "Sheds"'
+  - term: "sheet"
+    path: "Sheets And Sheet Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Sheets And Sheet Sets"'
+  - term: "sheet set"
+    path: "Sheets And Sheet Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Sheets And Sheet Sets"'
+  - term: "shelter"
+    path: "Camping Tents & Shelters"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Camping Tents & Shelters"'
+  - term: "shelving"
+    path: "Food Service Racks & Shelving"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Food Service Racks & Shelving"'
+  - term: "shelving"
+    path: "Shelving & Racks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shelving & Racks"'
+  - term: "shelving accessory"
+    path: "Shelving Accessories"
+    state: added
+    curation_note: 'V1 singular of "Shelving Accessories"'
+  - term: "shower accessory"
+    path: "Shower & Tub Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower & Tub Accessories"'
+  - term: "shower bench"
+    path: "Shower Benches"
+    state: added
+    curation_note: 'V1 singular of "Shower Benches"'
+  - term: "shower curtain"
+    path: "Shower Curtains"
+    state: added
+    curation_note: 'V1 singular of "Shower Curtains"'
+  - term: "shower curtain hook"
+    path: "Shower Curtain Hooks and Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower Curtain Hooks and Accessories"'
+  - term: "shower curtain rod"
+    path: "Shower Curtain Rods"
+    state: added
+    curation_note: 'V1 singular of "Shower Curtain Rods"'
+  - term: "shower door"
+    path: "Shower & Tub Doors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower & Tub Doors"'
+  - term: "shower enclosure"
+    path: "Shower and Bathtub Enclosures"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower and Bathtub Enclosures"'
+  - term: "shower faucet"
+    path: "Shower Faucets & Systems"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower Faucets & Systems"'
+  - term: "shower head"
+    path: "Shower Heads"
+    state: added
+    curation_note: 'V1 singular of "Shower Heads"'
+  - term: "shower panel"
+    path: "Shower Panels"
+    state: added
+    curation_note: 'V1 singular of "Shower Panels"'
+  - term: "showerhead"
+    path: "Shower Heads"
+    state: added
+    curation_note: 'V3 compound of "Shower Heads"'
+  - term: "sideboard"
+    path: "Sideboards & Buffets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Sideboards & Buffets"'
+  - term: "sign"
+    path: "Signs & Sign Holders"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Signs & Sign Holders"'
+  - term: "sign holder"
+    path: "Signs & Sign Holders"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Signs & Sign Holders"'
+  - term: "silverware serving piece"
+    path: "Flatware & Silverware Serving Pieces"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Flatware & Silverware Serving Pieces"'
+  - term: "silverware set"
+    path: "Flatware & Silverware Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Flatware & Silverware Sets"'
+  - term: "silverware single piece"
+    path: "Flatware & Silverware Single Pieces"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Flatware & Silverware Single Pieces"'
+  - term: "skillet"
+    path: "Electric Grills & Skillets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Electric Grills & Skillets"'
+  - term: "skillet"
+    path: "Skillets & Fry Pans"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Skillets & Fry Pans"'
+  - term: "slatwall accessory"
+    path: "Slatwall & Pegboard Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Slatwall & Pegboard Accessories"'
+  - term: "slatwalls"
+    path: "Slatwalls & Pegboards"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Slatwalls & Pegboards"'
+  - term: "slicer"
+    path: "Slicers, Peelers And Graters"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Slicers, Peelers And Graters"'
+  - term: "slide"
+    path: "Climbing Toys & Slides"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Climbing Toys & Slides"'
+  - term: "slide"
+    path: "Slides"
+    state: added
+    curation_note: 'V1 singular of "Slides"'
+  - term: "slipcover"
+    path: "Slipcovers"
+    state: added
+    curation_note: 'V1 singular of "Slipcovers"'
+  - term: "slow cooker"
+    path: "Slow Cookers"
+    state: added
+    curation_note: 'V1 singular of "Slow Cookers"'
+  - term: "smart lock"
+    path: "Smart & Electronic Door Locks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Smart & Electronic Door Locks"'
+  - term: "smoke detector"
+    path: "Smoke & CO Detectors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Smoke & CO Detectors"'
+  - term: "sofa"
+    path: "Sofas"
+    state: added
+    curation_note: 'V1 singular of "Sofas"'
+  - term: "sofa table"
+    path: "Sofa & Console Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Sofa & Console Tables"'
+  - term: "soup pot"
+    path: "Stock Pots, Soup Pots and Multi-Pots"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Stock Pots, Soup Pots and Multi-Pots"'
+  - term: "space heater"
+    path: "Space Heaters"
+    state: added
+    curation_note: 'V1 singular of "Space Heaters"'
+  - term: "specialty filing"
+    path: "Specialty Filing & Filing Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Specialty Filing & Filing Accessories"'
+  - term: "spice jar"
+    path: "Spice Jars & Racks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Spice Jars & Racks"'
+  - term: "spoon"
+    path: "Measuring Cups, Spoons, Scoops & Funnels"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Measuring Cups, Spoons, Scoops & Funnels"'
+  - term: "spoon rest"
+    path: "Utensil Crocks, Caddies, Chests and Spoon Rests"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Utensil Crocks, Caddies, Chests and Spoon Rests"'
+  - term: "sport rack"
+    path: "Bike And Sport Racks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bike And Sport Racks"'
+  - term: "stackable chair"
+    path: "Stackable Chairs"
+    state: added
+    curation_note: 'V1 singular of "Stackable Chairs"'
+  - term: "stage accessory"
+    path: "Stage Accessories"
+    state: added
+    curation_note: 'V1 singular of "Stage Accessories"'
+  - term: "stained glass panel"
+    path: "Stained Glass Panels"
+    state: added
+    curation_note: 'V1 singular of "Stained Glass Panels"'
+  - term: "stair tread"
+    path: "Stair Treads"
+    state: added
+    curation_note: 'V1 singular of "Stair Treads"'
+  - term: "stanchion"
+    path: "Stanchions"
+    state: added
+    curation_note: 'V1 singular of "Stanchions"'
+  - term: "stand"
+    path: "Carts & Stands"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Carts & Stands"'
+  - term: "stand"
+    path: "Towel Bars, Racks, and Stands"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Towel Bars, Racks, and Stands"'
+  - term: "standard bed pillow"
+    path: "Standard Bed Pillows"
+    state: added
+    curation_note: 'V1 singular of "Standard Bed Pillows"'
+  - term: "stationery book"
+    path: "Stationery & Coffee Table Books"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Stationery & Coffee Table Books"'
+  - term: "steamer"
+    path: "Vacuums & Steamers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Vacuums & Steamers"'
+  - term: "stick backsplash tile"
+    path: "Peel and Stick Backsplash Tile"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Peel and Stick Backsplash Tile"'
+  - term: "stock pot"
+    path: "Stock Pots, Soup Pots and Multi-Pots"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Stock Pots, Soup Pots and Multi-Pots"'
+  - term: "stockpot"
+    path: "Stock Pots, Soup Pots and Multi-Pots"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Stock Pots, Soup Pots and Multi-Pots"'
+  - term: "storage"
+    path: "Laundry Accessories & Storage"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Laundry Accessories & Storage"'
+  - term: "storage drawer"
+    path: "Storage Drawers"
+    state: added
+    curation_note: 'V1 singular of "Storage Drawers"'
+  - term: "stovetop kettle"
+    path: "Stovetop & Electric Tea Kettles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Stovetop & Electric Tea Kettles"'
+  - term: "strainer"
+    path: "Strainers, Colanders, & Salad Spinners"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Strainers, Colanders, & Salad Spinners"'
+  - term: "string light"
+    path: "String Lights"
+    state: added
+    curation_note: 'V1 singular of "String Lights"'
+  - term: "sugar bowl"
+    path: "Creamers & Sugar Bowls"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Creamers & Sugar Bowls"'
+  - term: "swag"
+    path: "Garlands & Swag"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Garlands & Swag"'
+  - term: "sweeper"
+    path: "Brooms and Sweepers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Brooms and Sweepers"'
+  - term: "swing set"
+    path: "Swing Sets & Playgrounds"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Swing Sets & Playgrounds"'
+  - term: "swing set accessory"
+    path: "Swing Set Accessories"
+    state: added
+    curation_note: 'V1 singular of "Swing Set Accessories"'
+  - term: "switch"
+    path: "Switches, Dimmers & Outlets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Switches, Dimmers & Outlets"'
+  - term: "system"
+    path: "Shower Faucets & Systems"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower Faucets & Systems"'
+  - term: "table"
+    path: "Potting Benches & Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Potting Benches & Tables"'
+  - term: "table accessory"
+    path: "Table Accessories"
+    state: added
+    curation_note: 'V1 singular of "Table Accessories"'
+  - term: "table lamp"
+    path: "Table Lamps"
+    state: added
+    curation_note: 'V1 singular of "Table Lamps"'
+  - term: "table tennis table"
+    path: "Table Tennis Tables"
+    state: added
+    curation_note: 'V1 singular of "Table Tennis Tables"'
+  - term: "table top game"
+    path: "Table Top Games & Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Table Top Games & Accessories"'
+  - term: "tabletop clock"
+    path: "Mantel & Tabletop Clocks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mantel & Tabletop Clocks"'
+  - term: "tabletop game"
+    path: "Table Top Games & Accessories"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Table Top Games & Accessories"'
+  - term: "tailgating wagon"
+    path: "Tailgating Wagons"
+    state: added
+    curation_note: 'V1 singular of "Tailgating Wagons"'
+  - term: "tapestry"
+    path: "Tapestries and Wall Hangings"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Tapestries and Wall Hangings"'
+  - term: "teacher resource"
+    path: "Teacher Resources"
+    state: added
+    curation_note: 'V1 singular of "Teacher Resources"'
+  - term: "teacup"
+    path: "Mugs & Teacups"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Mugs & Teacups"'
+  - term: "teapot"
+    path: "Teapots & Teapot Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Teapots & Teapot Sets"'
+  - term: "teapot set"
+    path: "Teapots & Teapot Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Teapots & Teapot Sets"'
+  - term: "teen accent pillow"
+    path: "Teen Accent Pillows"
+    state: added
+    curation_note: 'V1 singular of "Teen Accent Pillows"'
+  - term: "teen bed"
+    path: "Teen Beds"
+    state: added
+    curation_note: 'V1 singular of "Teen Beds"'
+  - term: "teen bookcase"
+    path: "Teen Bookcases"
+    state: added
+    curation_note: 'V1 singular of "Teen Bookcases"'
+  - term: "teen desk"
+    path: "Teen Desks"
+    state: added
+    curation_note: 'V1 singular of "Teen Desks"'
+  - term: "teen desk chair"
+    path: "Teen Desk Chairs"
+    state: added
+    curation_note: 'V1 singular of "Teen Desk Chairs"'
+  - term: "teen dresser"
+    path: "Teen Dressers"
+    state: added
+    curation_note: 'V1 singular of "Teen Dressers"'
+  - term: "teens headboard"
+    path: "Teens Headboards"
+    state: added
+    curation_note: 'V1 singular of "Teens Headboards"'
+  - term: "telephone table"
+    path: "Plant & Telephone Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Plant & Telephone Tables"'
+  - term: "therapeutic cushion"
+    path: "Therapeutic Cushions"
+    state: added
+    curation_note: 'V1 singular of "Therapeutic Cushions"'
+  - term: "throw"
+    path: "Blankets And Throws"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Blankets And Throws"'
+  - term: "tile trim"
+    path: "Tile Trims"
+    state: added
+    curation_note: 'V1 singular of "Tile Trims"'
+  - term: "toilet brush"
+    path: "Toilet Brushes & Plungers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Toilet Brushes & Plungers"'
+  - term: "toilet paper holder"
+    path: "Toilet Paper Holders"
+    state: added
+    curation_note: 'V1 singular of "Toilet Paper Holders"'
+  - term: "toilet seat decal"
+    path: "Toilet Seat Decals"
+    state: added
+    curation_note: 'V1 singular of "Toilet Seat Decals"'
+  - term: "tool cabinet"
+    path: "Tool Cabinets"
+    state: added
+    curation_note: 'V1 singular of "Tool Cabinets"'
+  - term: "tool holder"
+    path: "Tool Holders"
+    state: added
+    curation_note: 'V1 singular of "Tool Holders"'
+  - term: "towel bar"
+    path: "Towel Bars, Racks, and Stands"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Towel Bars, Racks, and Stands"'
+  - term: "towel hook"
+    path: "Towel & Robe Hooks"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Towel & Robe Hooks"'
+  - term: "towel ring"
+    path: "Towel Rings"
+    state: added
+    curation_note: 'V1 singular of "Towel Rings"'
+  - term: "towel warmer"
+    path: "Towel Warmers"
+    state: added
+    curation_note: 'V1 singular of "Towel Warmers"'
+  - term: "toy box"
+    path: "Toy Boxes and Organizers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Toy Boxes and Organizers"'
+  - term: "track lighting track"
+    path: "Track Lighting Tracks, Rails & Connectors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Track Lighting Tracks, Rails & Connectors"'
+  - term: "training table"
+    path: "Computer & Training Tables"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Computer & Training Tables"'
+  - term: "trash can"
+    path: "Trash Cans & Recycling"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Trash Cans & Recycling"'
+  - term: "travel mug"
+    path: "Water Bottles, Travel Mugs & Tumblers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Water Bottles, Travel Mugs & Tumblers"'
+  - term: "tree"
+    path: "Faux Plants and Trees"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Faux Plants and Trees"'
+  - term: "tree"
+    path: "Live Plants and Trees"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Live Plants and Trees"'
+  - term: "tree décor"
+    path: "Ornaments & Tree Décor"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Ornaments & Tree Décor"'
+  - term: "trellis"
+    path: "Trellises"
+    state: added
+    curation_note: 'V1 singular of "Trellises"'
+  - term: "trivet"
+    path: "Coasters & Trivets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Coasters & Trivets"'
+  - term: "trunk"
+    path: "Trunks"
+    state: added
+    curation_note: 'V1 singular of "Trunks"'
+  - term: "tub"
+    path: "Tubs And Whirlpools"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Tubs And Whirlpools"'
+  - term: "tub accessory"
+    path: "Shower & Tub Accessories"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower & Tub Accessories"'
+  - term: "tub door"
+    path: "Shower & Tub Doors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Shower & Tub Doors"'
+  - term: "tub faucet"
+    path: "Tub Faucets"
+    state: added
+    curation_note: 'V1 singular of "Tub Faucets"'
+  - term: "tumbler"
+    path: "Water Bottles, Travel Mugs & Tumblers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Water Bottles, Travel Mugs & Tumblers"'
+  - term: "tv mount"
+    path: "TV Mounts"
+    state: added
+    curation_note: 'V1 singular of "TV Mounts"'
+  - term: "tv mount accessory"
+    path: "TV Mount Accessories"
+    state: added
+    curation_note: 'V1 singular of "TV Mount Accessories"'
+  - term: "tv stand"
+    path: "TV Stands & Entertainment Centers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "TV Stands & Entertainment Centers"'
+  - term: "tv stand accessory"
+    path: "TV Stand Accessories"
+    state: added
+    curation_note: 'V1 singular of "TV Stand Accessories"'
+  - term: "tv tray"
+    path: "TV Trays"
+    state: added
+    curation_note: 'V1 singular of "TV Trays"'
+  - term: "urn"
+    path: "Vases, Urns, Jars, & Bottles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Vases, Urns, Jars, & Bottles"'
+  - term: "utensil crock"
+    path: "Utensil Crocks, Caddies, Chests and Spoon Rests"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Utensil Crocks, Caddies, Chests and Spoon Rests"'
+  - term: "vacuum"
+    path: "Vacuums & Steamers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Vacuums & Steamers"'
+  - term: "valance"
+    path: "Valances & Kitchen Curtains"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Valances & Kitchen Curtains"'
+  - term: "valve"
+    path: "Valves"
+    state: added
+    curation_note: 'V1 singular of "Valves"'
+  - term: "vanity"
+    path: "Vanities"
+    state: added
+    curation_note: 'V1 singular of "Vanities"'
+  - term: "vanity base"
+    path: "Vanity Bases"
+    state: added
+    curation_note: 'V1 singular of "Vanity Bases"'
+  - term: "vanity top"
+    path: "Vanity Tops"
+    state: added
+    curation_note: 'V1 singular of "Vanity Tops"'
+  - term: "vas"
+    path: "Vases, Urns, Jars, & Bottles"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Vases, Urns, Jars, & Bottles"'
+  - term: "waiting room chair"
+    path: "Waiting Room Chairs"
+    state: added
+    curation_note: 'V1 singular of "Waiting Room Chairs"'
+  - term: "wall basket"
+    path: "Wall Organizers, Wall Baskets, and Key Organizers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Wall Organizers, Wall Baskets, and Key Organizers"'
+  - term: "wall clock"
+    path: "Wall Clocks"
+    state: added
+    curation_note: 'V1 singular of "Wall Clocks"'
+  - term: "wall hanging"
+    path: "Tapestries and Wall Hangings"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Tapestries and Wall Hangings"'
+  - term: "wall mirror"
+    path: "Wall & Accent Mirrors"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Wall & Accent Mirrors"'
+  - term: "wall mounted shelf"
+    path: "Wall Mounted Shelves"
+    state: added
+    curation_note: 'V1 singular of "Wall Mounted Shelves"'
+  - term: "wall organiser"
+    path: "Wall Organizers, Wall Baskets, and Key Organizers"
+    state: added
+    row: 2
+    curation_note: 'V2 spelling of "Wall Organizers, Wall Baskets, and Key Organizers"'
+  - term: "wall organizer"
+    path: "Wall Organizers, Wall Baskets, and Key Organizers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Wall Organizers, Wall Baskets, and Key Organizers"'
+  - term: "wall plate"
+    path: "Wall Plates"
+    state: added
+    curation_note: 'V1 singular of "Wall Plates"'
+  - term: "wall sconce"
+    path: "Wall Sconces"
+    state: added
+    curation_note: 'V1 singular of "Wall Sconces"'
+  - term: "wall sticker"
+    path: "Wall Stickers"
+    state: added
+    curation_note: 'V1 singular of "Wall Stickers"'
+  - term: "wall tile"
+    path: "Floor & Wall Tile"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Floor & Wall Tile"'
+  - term: "wardrobe"
+    path: "Armoires & Wardrobes"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Armoires & Wardrobes"'
+  - term: "washer set"
+    path: "Washer and Dryer Sets"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Washer and Dryer Sets"'
+  - term: "washing machine"
+    path: "Washing Machines"
+    state: added
+    curation_note: 'V1 singular of "Washing Machines"'
+  - term: "water bottle"
+    path: "Water Bottles, Travel Mugs & Tumblers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Water Bottles, Travel Mugs & Tumblers"'
+  - term: "water cooler"
+    path: "Water Coolers & Dispensers"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Water Coolers & Dispensers"'
+  - term: "water filter pitcher"
+    path: "Water Filter Pitchers"
+    state: added
+    curation_note: 'V1 singular of "Water Filter Pitchers"'
+  - term: "watering can"
+    path: "Watering Cans"
+    state: added
+    curation_note: 'V1 singular of "Watering Cans"'
+  - term: "weather instrument"
+    path: "Weather Instruments"
+    state: added
+    curation_note: 'V1 singular of "Weather Instruments"'
+  - term: "weather vane"
+    path: "Cupolas & Weathervanes"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Cupolas & Weathervanes"'
+  - term: "weathervane"
+    path: "Cupolas & Weathervanes"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Cupolas & Weathervanes"'
+  - term: "whirlpool"
+    path: "Tubs And Whirlpools"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Tubs And Whirlpools"'
+  - term: "whiteboards"
+    path: "Bulletin Boards, Whiteboards, Chalkboards"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bulletin Boards, Whiteboards, Chalkboards"'
+  - term: "wine bottle carrier"
+    path: "Wine Bottle Carriers"
+    state: added
+    curation_note: 'V1 singular of "Wine Bottle Carriers"'
+  - term: "wine glass"
+    path: "Wine and Champagne Glasses"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Wine and Champagne Glasses"'
+  - term: "wine rack"
+    path: "Wine Racks"
+    state: added
+    curation_note: 'V1 singular of "Wine Racks"'
+  - term: "wine refrigerator"
+    path: "Wine Refrigerators"
+    state: added
+    curation_note: 'V1 singular of "Wine Refrigerators"'
+  - term: "wine tool"
+    path: "Bar & Wine Tools"
+    state: added
+    row: 2
+    curation_note: 'N1 component of "Bar & Wine Tools"'
+  - term: "wineglass"
+    path: "Wine and Champagne Glasses"
+    state: added
+    row: 2
+    curation_note: 'V3 compound of "Wine and Champagne Glasses"'
+  - term: "wok"
+    path: "Woks"
+    state: added
+    curation_note: 'V1 singular of "Woks"'
+  - term: "work bench"
+    path: "Workbenches"
+    state: added
+    curation_note: 'V3 compound of "Workbenches"'
+  - term: "workbench"
+    path: "Workbenches"
+    state: added
+    curation_note: 'V1 singular of "Workbenches"'
+  - term: "wreath"
+    path: "Wreaths"
+    state: added
+    curation_note: 'V1 singular of "Wreaths"'

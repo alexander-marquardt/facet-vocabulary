@@ -1,0 +1,10 @@
+# One entry of elastic/prism-wands data/wands/vocab_rows/PRODUCT_CLASS_blind_phrases.yaml at
+# commit 311fd8776a7556768bcb60498e449b09235e53ea, copied as written: the shape
+# `prism-engine import-value-row-entries` reads. tests/test_prism_rows.py checks the keys and
+# nesting of rows/wands/PRODUCT_CLASS_name_rows.yaml against it (no PRISM install in this CI).
+entries:
+  - term: "10 cup coffee maker"
+    path: "Coffee Makers"
+    state: added
+    row: 2
+    curation_note: 'R11 anthropic-claude-5.5-opus phrase for "coffee makers", one of 1 target'

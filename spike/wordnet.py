@@ -56,20 +56,7 @@ class WordNet:
 
     @classmethod
     def load(cls, path: Path) -> WordNet:
-        wanted = {f"index.{p}" for p in POS_FILES} | {"data.noun"}
-        files: dict[str, str] = {}
-        if path.is_dir():
-            for name in wanted:
-                f = path / "dict" / name
-                if f.exists():
-                    files[name] = f.read_text(encoding="latin-1")
-        else:
-            with tarfile.open(path) as tar:
-                for member in tar.getmembers():
-                    base = member.name.rsplit("/", 1)[-1]
-                    if base in wanted and member.isfile():
-                        files[base] = tar.extractfile(member).read().decode("latin-1")
-        return cls(files)
+        return cls(read_files(path))
 
     def artifact_senses(self, lemma: str) -> list[Synset]:
         """The noun.artifact synsets of `lemma`, most frequent sense first."""
@@ -108,3 +95,23 @@ class WordNet:
                 if cand in self.noun_index:
                     return cand
         return word
+
+
+FILES = tuple(f"index.{p}" for p in POS_FILES) + ("data.noun",)
+
+
+def read_files(path: Path) -> dict[str, str]:
+    """The text of each of FILES in `path`: a directory holding `dict/`, or the WNdb tarball."""
+    files: dict[str, str] = {}
+    if path.is_dir():
+        for name in FILES:
+            f = path / "dict" / name
+            if f.exists():
+                files[name] = f.read_text(encoding="latin-1")
+    else:
+        with tarfile.open(path) as tar:
+            for member in tar.getmembers():
+                base = member.name.rsplit("/", 1)[-1]
+                if base in FILES and member.isfile():
+                    files[base] = tar.extractfile(member).read().decode("latin-1")
+    return files
