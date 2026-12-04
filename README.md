@@ -9,4 +9,4 @@ Give it a list of category names (or other facet values, such as colours). It re
 
 It reads only the names it is given and pinned snapshots of public sources. It never reads products, queries or relevance judgments, and the same input always gives the same output.
 
-Status: being designed.
+Status: being designed. A spike (issue #1) measures first whether public sources are rich enough: [spike/README.md](spike/README.md), with its numbers in [spike/REPORT.md](spike/REPORT.md).
