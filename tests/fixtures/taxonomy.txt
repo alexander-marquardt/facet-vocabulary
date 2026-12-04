@@ -1,0 +1,7 @@
+# Google_Product_Taxonomy_Version: test-fixture
+1 - Furniture
+2 - Furniture > Sofas
+3 - Furniture > Sofas > Sectional Sofas
+4 - Furniture > Sofas > Futons
+5 - Furniture > Tables
+6 - Furniture > Tables > Coffee & Cocktail Tables

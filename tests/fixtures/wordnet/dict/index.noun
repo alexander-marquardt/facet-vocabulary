@@ -1,0 +1,24 @@
+  1 This is a test fragment in the format of WordNet 3.0's index.noun.
+bread n 1 0 1 0 00000800
+cocktail_table n 1 0 1 0 00000200
+coffee n 1 0 1 0 00000600
+coffee_table n 1 0 1 0 00000200
+convertible n 1 0 1 0 00000101
+cooking_pan n 1 0 1 0 00000900
+couch n 1 0 1 0 00000100
+futon n 1 0 1 0 00000104
+grater n 1 0 1 0 00000702
+light n 2 0 2 0 00000400 00000401
+light_source n 1 0 1 0 00000401
+lounge n 1 0 1 0 00000100
+loveseat n 1 0 1 0 00000102
+night_table n 1 0 1 0 00000500
+nightstand n 1 0 1 0 00000500
+pan n 1 0 1 0 00000900
+peeler n 1 0 1 0 00000701
+slicer n 1 0 1 0 00000700
+sofa n 1 0 1 0 00000100
+sofa_bed n 1 0 1 0 00000101
+sofa_spirit n 1 0 1 0 00000103
+stand n 1 0 1 0 00000501
+table n 1 0 1 0 00000300
