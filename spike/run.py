@@ -155,6 +155,10 @@ def _ri_section(ri: dict) -> list[str]:
     ]
 
 
+def by_rule(rows: list[dict]) -> dict[str, dict[str, int]]:
+    raise NotImplementedError("slice 3")
+
+
 def sample(names: list[str]) -> list[str]:
     ordered = sorted(names)
     return sorted(random.Random(SAMPLE_SEED).sample(ordered, min(SAMPLE_SIZE, len(ordered))))
@@ -163,7 +167,7 @@ def sample(names: list[str]) -> list[str]:
 def report(
     class_rows: list[dict], classes: list[str], cat_rows: list[dict], categories: list[str],
     versions: dict[str, str], uncapped: tuple[list[dict], list[dict]] | None = None,
-    ri: dict | None = None,
+    ri: dict | None = None, wands: dict | None = None,
 ) -> str:
     cs, gs = stats(class_rows, classes), stats(cat_rows, categories)
     lines = [
