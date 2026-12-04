@@ -1,0 +1,95 @@
+# An invented record in the shape v3 writes (agent-ops#842); no row is copied from R&I.
+# index: test_vocab_terms_fixture
+# read at: 2026-12-04T00:00:00Z
+pin: "vocab_terms_index"
+index: "test_vocab_terms_fixture"
+rows: 11
+documents:
+  "0000000000000000000000000000000000000001":
+    curation_state: "included"
+    entry_path: "Home/Furniture/Sofas"
+    persona: "Combined"
+    value: "Sofas"
+    version: 1
+    vocab_marker: "CATEGORY:entries"
+  "0000000000000000000000000000000000000002":
+    curation_state: "included"
+    entry_path: "Home/Furniture/Sofas"
+    persona: "Combined"
+    value: "Couch"
+    version: 1
+    vocab_marker: "CATEGORY:entries"
+  "0000000000000000000000000000000000000003":
+    curation_state: "included"
+    entry_path: "Home/Furniture/Sofas"
+    entry_row: 2
+    persona: "Combined"
+    value: "Futons"
+    version: 1
+    vocab_marker: "CATEGORY:entries"
+  "0000000000000000000000000000000000000004":
+    curation_state: "included"
+    entry_path: "Home/Furniture/Sofas"
+    entry_row: 3
+    persona: "Combined"
+    value: "Lounges"
+    version: 1
+    vocab_marker: "CATEGORY:entries"
+  "0000000000000000000000000000000000000005":
+    curation_state: "included"
+    entry_column: "other_synonyms"
+    entry_path: "Home/Furniture/Sofas"
+    entry_row: 2
+    persona: "Combined"
+    value: "Settee"
+    version: 1
+    vocab_marker: "CATEGORY:entries"
+  "0000000000000000000000000000000000000006":
+    curation_state: "included"
+    entry_path: "Home/Furniture/Sofas"
+    entry_row: 2
+    persona: "Combined"
+    value: "Sitting thing"
+    version: 1
+    vocab_marker: "CATEGORY:entries"
+  "0000000000000000000000000000000000000007":
+    curation_state: "excluded"
+    entry_path: "Home/Furniture/Sofas"
+    persona: "Combined"
+    value: "sofa"
+    version: 1
+    vocab_marker: "CATEGORY:entries"
+  "0000000000000000000000000000000000000008":
+    curation_state: "excluded"
+    persona: "Combined"
+    value: "couch"
+    version: 1
+    vocab_marker: "CATEGORY"
+  "0000000000000000000000000000000000000009":
+    curation_state: "included"
+    entry_path: "Home/Furniture"
+    persona: "Combined"
+    value: "Furniture"
+    version: 1
+    vocab_marker: "CATEGORY:entries"
+  "0000000000000000000000000000000000000010":
+    curation_state: "included"
+    entry_path: "Home/Furniture/Sofas"
+    persona: "Stress-Test"
+    value: "Divan"
+    version: 1
+    vocab_marker: "CATEGORY:entries"
+  "0000000000000000000000000000000000000011":
+    curation_state: "included"
+    persona: "Combined"
+    product_count: 12
+    value: "Furniture"
+    value_canonical: 2.5
+    version: 1
+    vocab_marker: "CATEGORY"
+mappings:
+  properties:
+    entry_path:
+      type: "keyword"
+settings:
+  number_of_shards: 1
