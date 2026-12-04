@@ -3,16 +3,13 @@
 version: 1
 repo: alexander-marquardt/facet-vocabulary
 lanes:
-  lane:developer-efficiency: 20
   lane:integrator: 25
   lane:core-prism: 40
-  lane:sister-repos: 15
   lane:runtime-performance: 25
   lane:ci-throughput: 15
   lane:code-cleanliness: 15
   lane:benchmarks-articles: 25
-  lane:security: 30
-  lane:search-quality: 0
+  lane:security: 20
   lane:merchandiser-experience: 3
   lane:reliability: 15
   lane:facet-vocabulary: 20   # the lane the queue draws this repo's issues under (elastic/prism#17540)
