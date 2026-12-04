@@ -1,0 +1,38 @@
+{
+  "about": "Counts only (issue #1 slice 2): the slice-1 rules on R&I's category node names, compared with R&I's reviewed CATEGORY rows. No R&I word, row or node name is kept here.",
+  "counts": {
+    "excluded_rows_on_names": 7,
+    "excluded_words": 28,
+    "names": 1315,
+    "names_with_a_proposal_beyond_name": 692,
+    "names_with_a_recalled_row": 10,
+    "names_with_reviewed_rows": 159,
+    "proposed_beyond_name": 6502,
+    "proposed_excluded_everywhere": 16,
+    "proposed_excluded_on_the_name": 2,
+    "proposed_that_r_and_i_holds": 10,
+    "recalled": {
+      "equivalent": 1,
+      "narrower": 9
+    },
+    "reviewed_rows": {
+      "equivalent": 141,
+      "narrower": 120
+    },
+    "reviewed_rows_that_are_the_name": 1383,
+    "row_type_agreement": {
+      "equivalent->equivalent": 0,
+      "equivalent->narrower": 1,
+      "narrower->equivalent": 7,
+      "narrower->narrower": 2
+    }
+  },
+  "record_index": "prism_vocab_terms_retail_and_industrial_2026-12-01-1952",
+  "record_read_at": "2026-12-03T14:23:41Z",
+  "snapshots": {
+    "google_taxonomy": "Google_Product_Taxonomy_Version: 2021-09-21 sha256:30039729880ec5ac4851de088ad228a6898aa253f0de5d5ebea5bb1437478fce",
+    "wands_product": "wayfair/WANDS@3b74dcf4ba29ab8ff3e6a50b5b09fc627cb882b5 sha256:d993926254572e6eba96c8fd87cc549a17fb91ad3748308036eee4cf92b10ac6",
+    "wordnet": "Princeton WordNet 3.0 (database files) sha256:658b1ba191f5f98c2e9bae3e25c186013158f30ef779f191d2a44e5d25046dc8"
+  },
+  "source": "elastic/prism-retail-and-industrial@712d57a0 config_record/vocab_terms.yaml"
+}

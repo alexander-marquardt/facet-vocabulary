@@ -1,6 +1,6 @@
 # Spike: are WordNet and the Google product taxonomy rich enough? (issue #1)
 
-A throwaway script, not the tool: it measures whether two public lexical sources produce useful facet vocabulary from the WANDS product class and category names alone. The numbers and 50 sampled classes are in [REPORT.md](REPORT.md). This is slice 1 of the spike; the check against elastic/prism-retail-and-industrial's reviewed rows (slice 2) and the recommendation (slice 3, after elastic/prism-wands#109 is measured) come next.
+A throwaway script, not the tool: it measures whether two public lexical sources produce useful facet vocabulary from the WANDS product class and category names alone. The numbers and 50 sampled classes are in [REPORT.md](REPORT.md). Slice 1 is the generator and its numbers; slice 2, the check against elastic/prism-retail-and-industrial's reviewed rows, is [below](#slice-2-the-ri-sanity-check); the recommendation (slice 3, after elastic/prism-wands#109 is measured) comes next.
 
 ## Run it
 
@@ -8,7 +8,7 @@ A throwaway script, not the tool: it measures whether two public lexical sources
 python3 -m spike all .snapshots
 ```
 
-It needs Python 3.11 or later and nothing outside the standard library. It downloads each snapshot into `.snapshots/` once and refuses any file whose SHA-256 is not the pinned one ([snapshots.py](snapshots.py)), then writes `spike/data/` (the name lists), `spike/out/` (every row, JSONL, not committed) and `REPORT.md`. Nothing is fetched while rows are generated. Two runs give byte-identical files; `tests/test_spike.py` checks that and each rule below on small fixture fragments.
+It needs Python 3.11 or later and nothing outside the standard library. It downloads each snapshot into `.snapshots/` once and refuses any file whose SHA-256 is not the pinned one ([snapshots.py](snapshots.py)), then writes `spike/data/` (the name lists), `spike/out/` (every row, JSONL, not committed) and `REPORT.md`, which also carries slice 2's counts from `spike/data/ri_check.json`. Nothing is fetched while rows are generated. Two runs give byte-identical files; `tests/test_spike.py` checks that and each rule below on small fixture fragments.
 
 ## Inputs
 
@@ -59,3 +59,31 @@ The numbers are in REPORT.md; this is what they say about the two sources, not y
 - **WordNet's most frequent artifact sense is often the wrong product.** In the 50 samples: `set` is a stage set (`knife stage set`), `cushion` a shock absorber (`furniture shock absorber`), `blanket` a cover, `storage` a depot (`log entrepot`). A1 removes food and people, not these.
 - **Generic heads make phrases that fire many classes.** 364 of 2,983 class phrases fire more than one class even with the caps; `accessory` and the phrases WordNet puts under it (`belt`, `holster`, `bandolier`) top the list. Without A2 and G2 it is 1,410 of 4,680.
 - **What does look usable:** the singular, spelling and closed-compound variants (`nightstand`, `organiser`), the components of multi-thing names, and synonyms of single-word heads where WordNet's sense is the product (`couch`, `garden chair` for lawn chair, `air conditioning`). Those are the rows a "build only part" option would keep.
+
+## Slice 2: the R&I sanity check
+
+```
+python3 -m spike ri .snapshots <record> "<repo>@<commit> config_record/vocab_terms.yaml"
+python3 -m spike all .snapshots
+```
+
+elastic/prism-retail-and-industrial (R&I) is private. `<record>` is its `config_record/vocab_terms.yaml`, the record v3 commits of the served terms index, read from a local checkout. The first command writes the counts and nothing else to `spike/data/ri_check.json`, with the label, the record's index and read time, and the snapshot versions. The second command puts those counts into REPORT.md. No R&I word, row or node name is committed or is an input to the rules (issue #1, Asked 8 and 9), and `tests/test_spike.py` checks that the counts file holds none. The tests use an invented record of the same shape (`tests/fixtures/ri_record.yaml`).
+
+The rules are slice 1's, unchanged. The comparison is taken as follows:
+
+- **C1 Rows read.** Only persona `Combined`. A `CATEGORY:entries` document is a reviewed row of the node named by the last segment of its `entry_path`. With no `entry_row` it is on row 1 (*equivalent*); on row 2 or later it is on an extra row (*narrower*). A word in a row's `other_synonyms` column is searched but triggers nothing, so it is left out. An excluded `CATEGORY:entries` row is an exclusion on its node. An excluded `CATEGORY` document is a word excluded everywhere.
+- **C2 Names run.** Every segment of every `entry_path`, deduplicated: the tree's node names. Each is run through the slice-1 rules as a WANDS name is.
+- **C3 Folding.** Phrases are compared by their words, lower-cased and each made singular by V1 (`Hex Keys` is `hex key`).
+- **C4 The name itself.** A reviewed row or proposal whose fold equals the name's, or one of its components' (N1 to N3), is the name. It is counted apart and is in neither recall nor proposals.
+- **C5 Counts.** *Recall*: reviewed rows beyond the name that the rules propose for the same name. *Row-type agreement*: on those rows, R&I's row type against the rules' type. *Excluded*: rows the rules give a name, the name's own forms included, that equal an exclusion on that name or a word excluded everywhere. A word excluded everywhere is counted once for each name it is proposed for.
+
+No rule was changed after reading the numbers (2026-12-04).
+
+## What slice 2 shows
+
+The numbers are in REPORT.md (R&I record of 2026-12-03).
+
+- **The sources almost never find what R&I's merchandisers added.** 261 reviewed rows go beyond the name, on 159 of 1,315 node names. The rules propose 10 of them (4%), on 10 names. Meanwhile they propose 6,502 phrases beyond the name, on 692 names: R&I holds 10, so 0.15% of the proposals are rows a reviewer kept.
+- **The issue's three true synonyms show why.** WordNet's most frequent artifact sense of `trainer` is a flight simulator (`flight simulator`, `link trainer`), not a shoe, so `sneaker` is not proposed. `Duvets` gives `continental quilt` and `eiderdown` but not `comforter`. WordNet files `comforter` under `quilt`, the broader term above `duvet`, and the rules walk down to hyponyms, never up. (Its most frequent sense of `comforter` is also a baby's pacifier.) `Hex keys` gives nothing beyond its name, because WordNet has no `hex key` and no `allen key`. Retail synonyms are regional and trade words, and WordNet's general-English senses miss them.
+- **Row type agrees on 2 of the 10 recalled rows.** On 7, R&I keeps the word on an extra row (it triggers the category but is not a spelling of it) and the rules make it equivalent. WordNet's "same synset" is looser than a merchandiser's "same thing".
+- **Few proposals hit an exclusion.** 2 proposals equal an exclusion on their own name (R&I excludes 7 rows on these names), and 16 hit a word R&I excludes everywhere. With so few exclusions recorded, this measures little.
