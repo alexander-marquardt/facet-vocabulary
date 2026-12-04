@@ -1,0 +1,18 @@
+  1 This is a test fragment in the format of WordNet 3.0's data.noun. Offsets are not byte offsets.
+00000100 06 n 03 sofa 0 couch 0 lounge 0 003 ~ 00000101 n 0000 ~ 00000102 n 0000 ~ 00000103 n 0000 | an upholstered seat
+00000101 06 n 02 convertible 0 sofa_bed 0 002 @ 00000100 n 0000 ~ 00000104 n 0000 | a sofa that can be a bed
+00000102 06 n 01 loveseat 0 001 @ 00000100 n 0000 | a sofa for two
+00000103 18 n 01 sofa_spirit 0 001 @ 00000100 n 0000 | not an artifact: a test of the artifact-only rule
+00000104 06 n 01 futon 0 001 @ 00000101 n 0000 | a pad used as a bed
+00000200 06 n 02 coffee_table 0 cocktail_table 0 001 @ 00000300 n 0000 | low table
+00000300 06 n 01 table 0 001 ~ 00000200 n 0000 | furniture with a flat top
+00000400 19 n 01 light 0 000 | electromagnetic radiation: not an artifact
+00000401 06 n 02 light 0 light_source 0 000 | any device serving as a source of illumination
+00000500 06 n 02 nightstand 0 night_table 0 000 | a small table beside a bed
+00000501 06 n 01 stand 0 000 | a small table
+00000600 13 n 01 coffee 0 000 | a beverage: not an artifact
+00000700 06 n 01 slicer 0 000 | a knife for slicing
+00000701 06 n 01 peeler 0 000 | a knife for peeling
+00000702 06 n 01 grater 0 000 | a utensil for grating
+00000800 13 n 01 bread 0 000 | food: not an artifact
+00000900 06 n 02 pan 0 cooking_pan 0 000 | cooking utensil
