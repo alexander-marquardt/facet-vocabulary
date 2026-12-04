@@ -2,11 +2,12 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import pytest
 
-from spike import rules, run
+from spike import ri_check, rules, run
 from spike.rules import TaxonomyIndex, components, rows_for
 from spike.snapshots import SNAPSHOTS, ChecksumMismatch, verify
 from spike.taxonomy import Taxonomy
@@ -144,3 +145,78 @@ def test_a_name_matching_several_taxonomy_nodes_is_ambiguous(wn):
     rows = by_phrase("Sofas", wn, tax)
     assert "sectional sofa" not in rows and "doll sofa" not in rows
     assert rows["futon"]["sources"] == ["wordnet"]
+
+
+# Slice 2: the R&I sanity check, on an invented record in R&I's shape (tests/fixtures/ri_record.yaml).
+RI_RECORD = FIXTURES / "ri_record.yaml"
+
+
+def test_record_reader_reads_the_documents_block_only():
+    header, docs = ri_check.read_record(RI_RECORD)
+    assert header == {"index": "test_vocab_terms_fixture", "read_at": "2026-12-04T00:00:00Z"}
+    assert len(docs) == 11
+    assert docs[2]["entry_row"] == 2 and docs[10]["value_canonical"] == 2.5
+    assert all("type" not in d for d in docs)
+
+
+def test_reviewed_rows_by_row_type_leave_out_other_synonyms_and_other_personas():
+    included, excluded, excluded_words = ri_check.reviewed(ri_check.read_record(RI_RECORD)[1])
+    assert (included, excluded, excluded_words) == (
+        {
+            "Furniture": {"Furniture": "equivalent"},
+            "Sofas": {
+                "Sofas": "equivalent", "Couch": "equivalent", "Futons": "narrower",
+                "Lounges": "narrower", "Sitting thing": "narrower",
+            },
+        },
+        {"Sofas": {"sofa"}},
+        {"couch"},
+    )
+
+
+def test_comparison_counts(wn, tax):
+    counts = ri_check.compare(ri_check.read_record(RI_RECORD)[1], wn, tax)
+    assert counts == {
+        "names": 3,
+        "names_with_reviewed_rows": 1,
+        "reviewed_rows": {"equivalent": 1, "narrower": 3},
+        "reviewed_rows_that_are_the_name": 2,
+        "recalled": {"equivalent": 1, "narrower": 2},
+        "names_with_a_recalled_row": 1,
+        "row_type_agreement": {
+            "equivalent->equivalent": 1, "equivalent->narrower": 0,
+            "narrower->equivalent": 1, "narrower->narrower": 1,
+        },
+        "proposed_beyond_name": 13,
+        "names_with_a_proposal_beyond_name": 2,
+        "proposed_that_r_and_i_holds": 3,
+        "excluded_rows_on_names": 1,
+        "excluded_words": 1,
+        "proposed_excluded_on_the_name": 1,
+        "proposed_excluded_everywhere": 1,
+    }
+
+
+def test_counts_file_holds_no_r_and_i_word_and_is_byte_identical(wn, tax, tmp_path):
+    header, docs = ri_check.read_record(RI_RECORD)
+    out = []
+    for i in range(2):
+        path = tmp_path / f"ri_check_{i}.json"
+        ri_check.write(ri_check.compare(docs, wn, tax), header, "fixture", {"wordnet": "fixture"}, path)
+        out.append(path.read_bytes())
+    assert out[0] == out[1]
+    text = out[0].decode().lower()
+    for doc in docs:
+        assert doc["value"].lower() not in text, doc["value"]
+        assert all(seg.lower() not in text for seg in doc.get("entry_path", "").split("/") if seg)
+
+
+def test_report_carries_the_r_and_i_numbers(wn, tax, tmp_path):
+    header, docs = ri_check.read_record(RI_RECORD)
+    path = tmp_path / "ri_check.json"
+    ri_check.write(ri_check.compare(docs, wn, tax), header, "fixture", {"wordnet": "fixture"}, path)
+    rows = run.parse(run.generate(["Sofas"], wn, tax, {"wordnet": "fixture"}))
+    text = run.report(rows, ["Sofas"], rows, ["Sofas"], {"wordnet": "fixture"}, ri=json.loads(path.read_text()))
+    assert "## Sanity check against R&I's reviewed rows (slice 2)" in text
+    assert "| Recalled (R&I row 1 / extra rows / all) | 1 / 2 / 3 of 4 (75%) |" in text
+    assert "| Proposed beyond the name | 13, on 2 names; R&I holds 3 of them |" in text
