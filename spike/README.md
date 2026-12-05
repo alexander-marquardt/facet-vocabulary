@@ -22,7 +22,7 @@ The repository's own licence is a question for the build (issue #1, Asked 6), no
 
 ## Rules
 
-Every row is `(value, phrase, row_type, sources, rules)`: `value` is the name given, `phrase` what a shopper might type for it.
+Every row is `(value, phrase, row_type, sources, rules)`: `value` is the name given, `phrase` what a shopper might type for it. `rows_for(..., name_only=True)` runs the name rules alone (N1 to N3, V1 to V3, and W1 only to find a V3 compound), which `python3 -m facet_vocabulary wands-rows` writes in PRISM's row-import format ([README.md](../README.md)).
 
 **Names**
 - **N1 Components.** A name is split into components at `,`, `&`, `|`, `/` and the word `and`, any case.
