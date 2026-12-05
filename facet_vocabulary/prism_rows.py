@@ -2,7 +2,8 @@
 
 Only the name rules run (spike/README.md: N1 components, V1 singular, V2 spelling, V3 compounds);
 WordNet is read only to make a word singular and to attest a spelling or a compound. Each row is an
-`added` entry tied to the value it came from (`path`): an equivalent row carries no `row`, so the
+`added` entry tied to the value it came from (`path`: a class's name, or each full node path a
+category label names, as `import-category-node-entries` keys a node): an equivalent row carries no `row`, so the
 word joins the value's own row; a narrower row carries `row: 2`, an extra row that triggers the
 value (elastic/prism `import-value-row-entries`, which refuses a `row` below 2). Its
 `curation_note` names the rules that made it and the value. The same names and WordNet files give
@@ -26,17 +27,22 @@ RULE_IDS = {
 NARROWER_ROW = 2
 
 
-def entries(names: list[str], wn: WordNet) -> list[dict]:
-    """One entry per (phrase, value), sorted by phrase then value."""
+def entries(names: list[str], wn: WordNet, paths_of: dict[str, list[str]] | None = None) -> list[dict]:
+    """One entry per (phrase, path), sorted by phrase then path. A value's path is its name, unless
+    `paths_of` gives the paths it names (a category label's nodes, each keyed by its full path):
+    then each of the name's rows is on every one of them."""
     out = []
     for name in sorted(set(names)):
+        paths = paths_of[name] if paths_of is not None else [name]
         for row in rows_for(name, wn, None, name_only=True):
             ids = sorted(RULE_IDS[r] for r in row["rules"])  # name_only gives no other tag
-            entry = {"term": row["phrase"], "path": name, "state": "added"}
-            if row["row_type"] != EQUIVALENT:
-                entry["row"] = NARROWER_ROW
-            entry["curation_note"] = " + ".join(f"{i} {word}" for i, word in ids) + f' of "{name}"'
-            out.append(entry)
+            note = " + ".join(f"{i} {word}" for i, word in ids) + f' of "{name}"'
+            for path in paths:
+                entry = {"term": row["phrase"], "path": path, "state": "added"}
+                if row["row_type"] != EQUIVALENT:
+                    entry["row"] = NARROWER_ROW
+                entry["curation_note"] = note
+                out.append(entry)
     return sorted(out, key=lambda e: (e["term"], e["path"]))
 
 
