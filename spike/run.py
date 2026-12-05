@@ -31,6 +31,21 @@ def extract_names(product_csv: Path) -> tuple[list[str], list[str]]:
     return sorted(classes - {""}), sorted(categories - {""})
 
 
+def extract_category_paths(product_csv: Path) -> list[str]:
+    """Every WANDS category node's full path (`A`, `A / B`, `A / B / C`), each prefix of a
+    `category hierarchy` value a node of its own: only that column is read. A node's label is the
+    part after its last ` / `, split as `extract_names` splits it."""
+    csv.field_size_limit(sys.maxsize)
+    paths = set()
+    with product_csv.open(encoding="utf-8", newline="") as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            parts = [c.strip() for c in (row["category hierarchy"] or "").split(" / ")]
+            if "" in parts:
+                continue
+            paths.update(" / ".join(parts[: i + 1]) for i in range(len(parts)))
+    return sorted(paths)
+
+
 def generate(
     names: list[str], wn: WordNet, tax: TaxonomyIndex, versions: dict[str, str], caps: bool = True
 ) -> str:

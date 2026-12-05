@@ -130,6 +130,12 @@ def test_names_come_from_the_class_and_category_columns_only(tmp_path):
     classes, categories = run.extract_names(product)
     assert classes == ["Beds", "Sofas"]
     assert categories == ["Bedroom Furniture", "Beds", "Furniture", "Living Room Furniture"]
+    assert run.extract_category_paths(product) == [
+        "Furniture",
+        "Furniture / Bedroom Furniture",
+        "Furniture / Bedroom Furniture / Beds",
+        "Furniture / Living Room Furniture",
+    ]
 
 
 def test_a_synset_with_too_many_hyponyms_is_not_expanded(wn, tax, monkeypatch):

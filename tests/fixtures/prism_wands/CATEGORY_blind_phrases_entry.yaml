@@ -1,0 +1,9 @@
+# One entry of elastic/prism-wands data/wands/vocab_rows/CATEGORY_blind_phrases.yaml at
+# commit 311fd8776a7556768bcb60498e449b09235e53ea, copied as written: the shape
+# `prism-engine import-category-node-entries` reads. tests/test_prism_rows.py checks the keys and
+# nesting of rows/wands/CATEGORY_name_rows.yaml against it (no PRISM install in this CI).
+entries:
+  - term: "1 drawer nightstand"
+    path: "Baby & Kids / Teen Bedroom Furniture / Teen Nightstands"
+    state: added
+    curation_note: 'R11 anthropic-claude-5.5-opus phrase for "teen nightstands", one of 1 target'

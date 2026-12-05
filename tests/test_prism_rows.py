@@ -8,7 +8,16 @@ import pytest
 import yaml
 
 from facet_vocabulary import prism_rows, wordnet_subset
-from facet_vocabulary.__main__ import CLASS_ROWS, SUBSET, class_rows
+from facet_vocabulary.__main__ import (
+    CATEGORY_PATHS,
+    CATEGORY_ROWS,
+    CLASS_ROWS,
+    SUBSET,
+    category_rows,
+    class_rows,
+    label_paths,
+    read_names,
+)
 from spike.wordnet import WordNet, read_files
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -27,19 +36,60 @@ def test_the_class_rows_file_is_pinned_byte_for_byte():
     assert class_rows(WordNet.load(SUBSET)) == CLASS_ROWS.read_text(encoding="utf-8")
 
 
-def test_class_entries_have_the_keys_and_nesting_of_prism_wands_blind_phrases():
-    fixture = yaml.safe_load((FIXTURES / "prism_wands" / "PRODUCT_CLASS_blind_phrases_entry.yaml").read_text())
-    data = yaml.safe_load(CLASS_ROWS.read_text(encoding="utf-8"))
+def test_the_category_rows_file_is_pinned_byte_for_byte():
+    assert category_rows(WordNet.load(SUBSET)) == CATEGORY_ROWS.read_text(encoding="utf-8")
+
+
+def assert_shape_of(rows_file: Path, fixture_file: Path) -> list[dict]:
+    """`rows_file`'s entries have the keys, key order and value types of the fixture's entry.
+    `row` is the one key both PRISM importers read as optional: absent, the word joins the
+    value's or node's own row (an equivalent); 2, an extra row (a narrower). PRISM refuses a `row`
+    below 2. The category fixture has no narrower entry, so `row`, when present, follows `state`."""
+    fixture = yaml.safe_load(fixture_file.read_text(encoding="utf-8"))
+    data = yaml.safe_load(rows_file.read_text(encoding="utf-8"))
     assert list(data) == list(fixture) == ["entries"]
     (want,) = fixture["entries"]
+    keys = [k for k in want if k != "row"]
     for entry in data["entries"]:
-        # `row` is the one key PRISM reads as optional: absent, the word joins the value's own
-        # row (an equivalent); 2, an extra row (a narrower). PRISM refuses a `row` below 2.
-        assert [k for k in want if k in entry] == list(entry), entry
-        assert set(want) - set(entry) <= {"row"}, entry
-        assert all(type(entry[k]) is type(want[k]) for k in entry), entry
+        assert [k for k in entry if k != "row"] == keys, entry
+        assert all(type(entry[k]) is type(want[k]) for k in keys), entry
+        if "row" in entry:
+            assert list(entry).index("row") == list(entry).index("state") + 1, entry
+            assert type(entry["row"]) is int and entry["row"] == 2, entry
     assert {e.get("row") for e in data["entries"]} == {None, 2}
-    assert len(data["entries"]) == CLASS_ROWS.read_text(encoding="utf-8").count("\n  - term: ")
+    assert len(data["entries"]) == rows_file.read_text(encoding="utf-8").count("\n  - term: ")
+    return data["entries"]
+
+
+def test_class_entries_have_the_keys_and_nesting_of_prism_wands_blind_phrases():
+    assert_shape_of(CLASS_ROWS, FIXTURES / "prism_wands" / "PRODUCT_CLASS_blind_phrases_entry.yaml")
+
+
+def test_category_entries_have_the_keys_and_nesting_of_prism_wands_blind_phrases():
+    entries = assert_shape_of(CATEGORY_ROWS, FIXTURES / "prism_wands" / "CATEGORY_blind_phrases_entry.yaml")
+    paths = set(read_names(CATEGORY_PATHS))
+    assert {e["path"] for e in entries} <= paths
+    assert len({(e["term"], e["path"]) for e in entries}) == len(entries)
+
+
+def test_each_category_label_names_its_nodes():
+    by_label = label_paths(read_names(CATEGORY_PATHS))
+    assert sorted(by_label) == read_names(Path(CATEGORY_PATHS).with_name("wands_categories.txt"))
+    assert by_label["Floor Vases, Urns, Jars & Bottles"] == [
+        "Décor & Pillows / Home Accessories / Vases, Urns, Jars & Bottles / Floor Vases, Urns, Jars & Bottles"
+    ]
+    assert len(by_label["Bath Rugs & Mats"]) == 3
+
+
+def test_a_category_labels_rows_are_on_every_node_it_names(wn):
+    by_label = {"Sofas": ["Furniture / Sofas", "Kids / Sofas"], "Night Stands": ["Furniture / Night Stands"]}
+    rows = prism_rows.entries(list(by_label), wn, by_label)
+    assert [e for e in rows if e["term"] == "sofa"] == [
+        {"term": "sofa", "path": path, "state": "added", "curation_note": 'V1 singular of "Sofas"'}
+        for path in ("Furniture / Sofas", "Kids / Sofas")
+    ]
+    assert {e["path"] for e in rows if e["term"] == "nightstand"} == {"Furniture / Night Stands"}
+    assert not {"Sofas", "Night Stands"} & {e["path"] for e in rows}
 
 
 def test_only_the_name_rules_write_rows(wn):
