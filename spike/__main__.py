@@ -1,5 +1,5 @@
 """`python3 -m spike fetch <dir>` downloads and checks the snapshots;
-`python3 -m spike all <dir>` also writes spike/data (the WANDS names), spike/out (the rows)
+`python3 -m spike all <dir>` also writes spike/data (the WANDS names and category node paths), spike/out (the rows)
 and spike/REPORT.md, with slice 2's numbers from spike/data/ri_check.json when it is there;
 `python3 -m spike ri <dir> <record> <label>` runs the rules on the category node names of R&I's
 vocabulary record (`config_record/vocab_terms.yaml` of a local elastic/prism-retail-and-industrial
@@ -43,6 +43,8 @@ def main(argv: list[str]) -> int:
     out.mkdir(exist_ok=True)
     (data / "wands_classes.txt").write_text("\n".join(classes) + "\n", encoding="utf-8")
     (data / "wands_categories.txt").write_text("\n".join(categories) + "\n", encoding="utf-8")
+    paths = run.extract_category_paths(path_of(snap_dir, "wands_product"))
+    (data / "wands_category_paths.txt").write_text("\n".join(paths) + "\n", encoding="utf-8")
     wn = WordNet.load(path_of(snap_dir, "wordnet"))
     taxonomy = Taxonomy.load(path_of(snap_dir, "google_taxonomy"))
     tax = TaxonomyIndex.build(taxonomy, wn)

@@ -8,13 +8,13 @@ A throwaway script, not the tool: it measures whether two public lexical sources
 python3 -m spike all .snapshots
 ```
 
-It needs Python 3.11 or later and nothing outside the standard library. It downloads each snapshot into `.snapshots/` once and refuses any file whose SHA-256 is not the pinned one ([snapshots.py](snapshots.py)), then writes `spike/data/` (the name lists), `spike/out/` (every row, JSONL, not committed) and `REPORT.md`, which also carries slice 2's counts from `spike/data/ri_check.json` and slice 3's recommendation from `spike/data/wands_run.json`. Nothing is fetched while rows are generated. Two runs give byte-identical files; `tests/test_spike.py` checks that and each rule below on small fixture fragments.
+It needs Python 3.11 or later and nothing outside the standard library. It downloads each snapshot into `.snapshots/` once and refuses any file whose SHA-256 is not the pinned one ([snapshots.py](snapshots.py)), then writes `spike/data/` (the name lists and the category node paths `facet_vocabulary` keys the CATEGORY rows by), `spike/out/` (every row, JSONL, not committed) and `REPORT.md`, which also carries slice 2's counts from `spike/data/ri_check.json` and slice 3's recommendation from `spike/data/wands_run.json`. Nothing is fetched while rows are generated. Two runs give byte-identical files; `tests/test_spike.py` checks that and each rule below on small fixture fragments.
 
 ## Inputs
 
 | Source | Snapshot | What is read | Licence | What it means for publishing output |
 |---|---|---|---|---|
-| WANDS (wayfair/WANDS) | `dataset/product.csv` at commit `3b74dcf4`, SHA-256 pinned | the `product_class` column (split at `|`) and the `category hierarchy` column (split at ` / `) only: 601 class names and 1,922 category names, in `spike/data/`. No product name, description, feature, query or judgment. | MIT | the name lists may be published with the MIT notice |
+| WANDS (wayfair/WANDS) | `dataset/product.csv` at commit `3b74dcf4`, SHA-256 pinned | the `product_class` column (split at `|`) and the `category hierarchy` column (split at ` / `) only: 601 class names and 1,922 category names, and the 2,020 category node paths they label, in `spike/data/`. No product name, description, feature, query or judgment. | MIT | the name lists may be published with the MIT notice |
 | WordNet | Princeton WordNet 3.0 database files (`WNdb-3.0.tar.gz`), SHA-256 pinned | `index.noun`, `index.verb`, `index.adj`, `index.adv`, `data.noun` | WordNet 3.0 licence: use, copy, modify and distribute for any purpose without fee, keeping Princeton's copyright notice | derived rows may be published; the notice goes with them |
 | Google product taxonomy | `taxonomy-with-ids.en-US.txt`, version 2021-09-21, SHA-256 pinned | node paths | published by Google for Merchant Center feeds; no open licence is stated on the file | the spike fetches it and does not redistribute it. Publishing rows derived from it needs a licence answer before any build |
 
