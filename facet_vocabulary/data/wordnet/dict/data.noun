@@ -792,6 +792,7 @@
 04517823 06 n 02 vacuum 0 vacuum_cleaner 0 004 @ 03528263 n 0000 + 01244853 v 0101 %p 03258192 n 0000 ~ 03534776 n 0000 | an electrical home appliance that cleans by suction  
 04519153 06 n 01 valve 0 015 @ 03096960 n 0000 + 03128193 a 0101 + 05395548 n 0102 ~ 02670186 n 0000 ~ 02783459 n 0000 ~ 02927887 n 0000 ~ 03024333 n 0000 ~ 03036701 n 0000 ~ 03303669 n 0000 %p 03490449 n 0000 %p 03490649 n 0000 ~ 03576955 n 0000 ~ 03983928 n 0000 ~ 04127633 n 0000 ~ 04238953 n 0000 | control consisting of a mechanical device for controlling the flow of a fluid  
 04519536 06 n 01 valve 1 003 @ 03183080 n 0000 #p 02891788 n 0000 + 05395548 n 0102 | device in a brass wind instrument for varying the length of the air column to alter the pitch of a tone  
+04522168 06 n 01 vase 0 002 @ 03593526 n 0000 ~ 04516116 n 0000 | an open jar of glass or porcelain used as an ornament or to hold flowers  
 04543158 06 n 02 wagon 0 waggon 0 013 @ 04576211 n 0000 %p 02765028 n 0000 ~ 02787120 n 0000 ~ 02970849 n 0000 ~ 03027505 n 0000 ~ 03122295 n 0000 ~ 03558841 n 0000 ~ 03690600 n 0000 ~ 03765467 n 0000 ~ 04468847 n 0000 %p 04543772 n 0000 ~ 04543924 n 0000 ~ 04563020 n 0000 | any of various kinds of wheeled vehicles drawn by an animal or a tractor  
 04543509 06 n 02 wagon 4 coaster_wagon 0 001 @ 04576211 n 0000 | a child's four-wheeled toy cart sometimes used for coasting  
 04548280 06 n 01 wall_clock 0 001 @ 03046257 n 0000 | a clock mounted on a wall  
@@ -849,7 +850,6 @@
 05257737 08 n 04 lock 0 curl 0 ringlet 0 whorl 0 008 @ 05254795 n 0000 #p 05256862 n 0000 + 01030022 a 0201 + 01223616 v 0201 ~ 05257967 n 0000 ~ 05258051 n 0000 ~ 05258299 n 0000 ~ 05258743 n 0000 | a strand or cluster of hair  
 05313822 08 n 03 eyelid 0 lid 0 palpebra 0 005 @ 05313679 n 0000 #p 05311054 n 0000 + 00008055 v 0301 %p 05314919 n 0000 %p 05315095 n 0000 | either of two folds of skin that can be moved to cover or open the eye; "his lids would stay open no longer"  
 05395286 08 n 01 valve 0 007 @ 05225602 n 0000 #p 05388805 n 0000 + 03128193 a 0101 + 05395548 n 0102 ~ 05395098 n 0000 ~ 05395548 n 0000 ~ 05536638 n 0000 | a structure in a hollow organ (like the heart) with a flap to insure one-way flow of fluid through it  
-05397333 08 n 02 vessel 0 vas 0 003 @ 05246511 n 0000 #p 05511286 n 0000 ~ 05417975 n 0000 | a tube in which a body fluid circulates  
 05456456 08 n 03 rod 0 rod_cell 0 retinal_rod 0 003 @ 05455912 n 0000 #p 05426989 n 0000 %p 15088869 n 0000 | a visual receptor cell that is sensitive to dim light  
 05463533 08 n 04 center 0 centre 0 nerve_center 0 nerve_centre 0 008 @ 05462674 n 0000 ~ 05463873 n 0000 ~ 05477686 n 0000 ~ 05488385 n 0000 ~ 05490370 n 0000 ~ 05500312 n 0000 ~ 05500465 n 0000 ~ 05605192 n 0000 | a cluster of nerve cells governing a specific bodily process; "in most people the speech center is in the left hemisphere"  
 05526713 08 n 08 cock 0 prick 0 dick 0 shaft 1 pecker 0 peter 0 tool 0 putz 0 002 @ 05526384 n 0000 ;u 07124340 n 0000 | obscene terms for penis  

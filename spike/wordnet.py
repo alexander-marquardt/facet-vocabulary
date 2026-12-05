@@ -84,11 +84,14 @@ class WordNet:
         return out
 
     def singular(self, word: str) -> str:
-        """WordNet-attested singular of a noun (suffix rules of morphy, no exception list). A stripped
-        form WordNet lists wins over the word itself ("rings" -> "ring", though WordNet lists "rings")."""
+        """WordNet-attested singular of a noun (suffix rules of morphy, no exception list), the first
+        listed form in the order below. A stripped form WordNet lists wins over the word itself
+        ("rings" -> "ring", though WordNet lists "rings"). `s -> ""` comes before `ses -> s`, so a
+        `-ses` plural whose `-se` form is a noun keeps it ("vases" -> "vase", not the duct "vas";
+        "glasses" -> "glass", as WordNet has no "glasse") (#12)."""
         for suffix, repl in (
             ("ies", "y"), ("ves", "f"), ("ves", "fe"), ("ches", "ch"), ("shes", "sh"),
-            ("xes", "x"), ("zes", "z"), ("ses", "s"), ("men", "man"), ("s", ""),
+            ("xes", "x"), ("zes", "z"), ("s", ""), ("ses", "s"), ("men", "man"),
         ):
             if word.endswith(suffix):
                 cand = word[: -len(suffix)] + repl
