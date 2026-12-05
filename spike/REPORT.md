@@ -14,16 +14,16 @@ An *alternative* is any row; *beyond the name* counts values with a row from Wor
 
 | Names | Values | With an alternative | Beyond the name | With an equivalent | With a narrower | Narrower per value, median | Narrower, max | Rows | Phrases bound to >1 value | Rows on those phrases |
 |---|---|---|---|---|---|---|---|---|---|---|
-| WANDS product classes | 601 | 563 (94%) | 376 (63%) | 374 (62%) | 235 (39%) | 0 | 171 | 3689 | 364 of 2983 | 1070 |
-| WANDS category names | 1922 | 1780 (93%) | 1121 (58%) | 1105 (57%) | 744 (39%) | 0 | 171 | 12694 | 2115 of 6356 | 8453 |
-| Product classes, caps A2 and G2 off | 601 | 563 (94%) | 379 (63%) | 374 (62%) | 240 (40%) | 0 | 698 | 13281 | 1410 of 4680 | 10011 |
-| Category names, caps A2 and G2 off | 1922 | 1783 (93%) | 1132 (59%) | 1105 (57%) | 756 (39%) | 0 | 1269 | 40419 | 4692 of 10478 | 34633 |
+| WANDS product classes | 601 | 563 (94%) | 376 (63%) | 374 (62%) | 235 (39%) | 0 | 171 | 3688 | 364 of 2982 | 1070 |
+| WANDS category names | 1922 | 1780 (93%) | 1121 (58%) | 1105 (57%) | 744 (39%) | 0 | 171 | 12693 | 2115 of 6355 | 8453 |
+| Product classes, caps A2 and G2 off | 601 | 563 (94%) | 379 (63%) | 374 (62%) | 240 (40%) | 0 | 698 | 13280 | 1409 of 4679 | 10010 |
+| Category names, caps A2 and G2 off | 1922 | 1783 (93%) | 1132 (59%) | 1105 (57%) | 756 (39%) | 0 | 1269 | 40418 | 4691 of 10477 | 34632 |
 
 ### Product classes
 
 Values with a row from each source: google_taxonomy 20, name 537, wordnet 372.
 
-Most narrower rows: Shower Faucets & Systems (171); Switches, Dimmers & Outlets (171); Track Lighting Tracks, Rails & Connectors (135); Boxes, Bins, Baskets, & Buckets (124); Fixture Parts And Components (117); Potting Benches & Tables (78); Camping Tents & Shelters (71); Outdoor Lanterns & Lamps (70); Vases, Urns, Jars, & Bottles (70); Cooking Utensils (60).
+Most narrower rows: Shower Faucets & Systems (171); Switches, Dimmers & Outlets (171); Track Lighting Tracks, Rails & Connectors (135); Boxes, Bins, Baskets, & Buckets (124); Fixture Parts And Components (117); Potting Benches & Tables (78); Camping Tents & Shelters (71); Outdoor Lanterns & Lamps (70); Vases, Urns, Jars, & Bottles (69); Cooking Utensils (60).
 
 Phrases bound to the most values: `accessory` (13); `accouterment` (12); `accoutrement` (12); `baldric` (12); `baldrick` (12); `bandoleer` (12); `bandolier` (12); `belt` (12); `cartridge belt` (12); `furnishing` (12); `holster` (12); `life belt` (12); `money belt` (12); `safety belt` (12); `safety harness` (12).
 

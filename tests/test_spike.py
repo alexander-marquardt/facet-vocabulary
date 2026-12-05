@@ -55,6 +55,13 @@ def test_a_one_word_singular_component_shares_the_last_head(wn):
     assert components("Slicers, Peelers And Graters", wn) == [["slicer"], ["peeler"], ["grater"]]
 
 
+def test_v1_prefers_the_se_singular_of_a_ses_plural_when_both_are_nouns(wn):
+    # The fixture lists `vas` and `vase`: `s -> ""` is tried before `ses -> s` (#12).
+    assert wn.singular("vases") == "vase"
+    assert wn.singular("glasses") == "glass"
+    assert components("Floor Vases", wn) == [["floor", "vase"]]
+
+
 def test_components_of_a_several_thing_value_only_trigger_it(wn, tax):
     rows = by_phrase("Slicers, Peelers And Graters", wn, tax)
     assert {p for p, r in rows.items() if r["row_type"] == "equivalent"} == set()

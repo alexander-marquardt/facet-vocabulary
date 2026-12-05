@@ -4731,7 +4731,7 @@ entries:
     state: added
     row: 2
     curation_note: 'N1 component of "Floor Tiles & Wall Tiles"'
-  - term: "floor vas"
+  - term: "floor vase"
     path: "Décor & Pillows / Home Accessories / Vases, Urns, Jars & Bottles / Floor Vases, Urns, Jars & Bottles"
     state: added
     row: 2
@@ -10755,7 +10755,7 @@ entries:
     path: "Furniture / Game Tables & Game Room Furniture / Table Tennis Tables"
     state: added
     curation_note: 'V1 singular of "Table Tennis Tables"'
-  - term: "table vas"
+  - term: "table vase"
     path: "Décor & Pillows / Home Accessories / Vases, Urns, Jars & Bottles / Table Vases, Urns, Jars & Bottles"
     state: added
     row: 2
@@ -11529,7 +11529,7 @@ entries:
     path: "Home Improvement / Bathroom Remodel & Bathroom Fixtures / Bathroom Vanities / Vanity Tops"
     state: added
     curation_note: 'V1 singular of "Vanity Tops"'
-  - term: "vas"
+  - term: "vase"
     path: "Décor & Pillows / Home Accessories / Vases, Urns, Jars & Bottles"
     state: added
     row: 2

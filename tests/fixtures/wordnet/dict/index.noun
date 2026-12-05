@@ -7,6 +7,7 @@ convertible n 1 0 1 0 00000101
 cooking_pan n 1 0 1 0 00000900
 couch n 1 0 1 0 00000100
 futon n 1 0 1 0 00000104
+glass n 1 0 1 0 00001000
 grater n 1 0 1 0 00000702
 light n 2 0 2 0 00000400 00000401
 light_source n 1 0 1 0 00000401
@@ -22,3 +23,5 @@ sofa_bed n 1 0 1 0 00000101
 sofa_spirit n 1 0 1 0 00000103
 stand n 1 0 1 0 00000501
 table n 1 0 1 0 00000300
+vas n 1 0 1 0 00001100
+vase n 1 0 1 0 00001200
