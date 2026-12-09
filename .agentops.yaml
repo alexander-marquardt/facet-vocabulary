@@ -13,6 +13,8 @@ lanes:
   lane:merchandiser-experience: 3
   lane:reliability: 15
   lane:facet-vocabulary: 0    # the lane the queue draws this repo's issues under (elastic/prism#17540)
+  lane:cache-validity: 350
+  lane:policy-simplification: 350
 required_checks: .github/required-checks.json
 runner: github-hosted
 merge_method: optimistic-gate

@@ -16,7 +16,7 @@ AGENTOPS_YAML = ROOT / ".agentops.yaml"
 RETIRED = {"lane:developer-efficiency", "lane:search-quality", "lane:sister-repos"}
 
 # The weights of the lanes this file states, as elastic/prism main's `scripts/lane_weights.json` held them on
-# 2026-12-07 (`gh api repos/elastic/prism/contents/scripts/lane_weights.json`). A change to the table changes
+# 2026-12-07, plus the two lanes of the 2026-12-09 ruling (`gh api repos/elastic/prism/contents/scripts/lane_weights.json`). A change to the table changes
 # this copy and the file in the same PR.
 ACTIVE_TABLE = {
     "lane:integrator": 25,
@@ -29,6 +29,8 @@ ACTIVE_TABLE = {
     "lane:merchandiser-experience": 3,
     "lane:reliability": 15,
     "lane:facet-vocabulary": 0,
+    "lane:cache-validity": 350,
+    "lane:policy-simplification": 350,
 }
 
 
